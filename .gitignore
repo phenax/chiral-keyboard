@@ -1,0 +1,7 @@
+*.zip
+*.lck
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+*.log
+pcb/#auto_saved_files#

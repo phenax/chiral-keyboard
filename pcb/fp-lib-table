@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RP2040-Zero")(type "KiCad")(uri "${KIPRJMOD}/lib/rp2040-zero/RP2040-Zero.pretty")(options "")(descr ""))
+  (lib (name "keyswitches")(type "KiCad")(uri "${KIPRJMOD}/lib/keyswitches.pretty")(options "")(descr ""))
+  (lib (name "TRRS-4-pin")(type "KiCad")(uri "${KIPRJMOD}/lib/custom/TRRS-4-pin.pretty")(options "")(descr ""))
+)
