@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.7
         }
       },
       "diff_pair_dimensions": [
@@ -60,71 +60,31 @@
       ],
       "drc_exclusions": [
         [
-          "copper_edge_clearance|162930000|50983000|e556c6dc-cee6-43d1-aaec-a41a32c0ddbf|a80f76f1-e678-4fc0-85c6-517f75f0c9dd",
+          "lib_footprint_mismatch|167090000|41328500|b459c0fc-040d-4c9b-8ed6-3d484e1759e8|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "copper_edge_clearance|163770000|50933000|e556c6dc-cee6-43d1-aaec-a41a32c0ddbf|b6d27518-227c-4fd8-bf9c-f08fd1714587",
+          "silk_edge_clearance|186967281|61300000|b0e44839-128f-4982-b669-f090fc86e0a2|aa242ace-e1dc-4acf-8d27-a10ed97def83",
           ""
         ],
         [
-          "copper_edge_clearance|164620000|50563000|e556c6dc-cee6-43d1-aaec-a41a32c0ddbf|c7f05904-c8cf-4e20-bd60-38a910ef79df",
+          "silk_edge_clearance|186967873|55700000|b0e44839-128f-4982-b669-f090fc86e0a2|27f42e91-5b56-4367-b58f-56d213991e00",
           ""
         ],
         [
-          "copper_edge_clearance|166310000|50933000|e556c6dc-cee6-43d1-aaec-a41a32c0ddbf|7d2f57c3-d81a-4cb1-aba6-71bccb53ad5f",
+          "silk_over_copper|174100000|56731371|8a12f5e1-8130-4558-9479-a98daa2e9a18|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "copper_edge_clearance|167160000|50563000|e556c6dc-cee6-43d1-aaec-a41a32c0ddbf|bfe3bec2-32f4-42f5-918e-e5fa339f8c0a",
+          "silk_over_copper|175333351|55430743|081c06cc-8e1f-4063-b07b-9fa91814b136|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "copper_edge_clearance|168850000|50933000|e556c6dc-cee6-43d1-aaec-a41a32c0ddbf|eaf14b1f-035a-4f7e-ab51-97581e302566",
+          "silk_over_copper|175333351|55430743|4d62721b-ef2c-46d9-8f39-f28db6033959|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "copper_edge_clearance|169700000|50563000|e556c6dc-cee6-43d1-aaec-a41a32c0ddbf|57678d4f-6fc4-4bbb-abbf-1820094e18ec",
-          ""
-        ],
-        [
-          "copper_edge_clearance|171390000|50933000|e556c6dc-cee6-43d1-aaec-a41a32c0ddbf|67686b60-1a7c-4b03-9c83-3fb239e0d905",
-          ""
-        ],
-        [
-          "invalid_outline|161826000|30751000|77b4f55a-cb35-45de-9968-de831d5ef6ca|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "invalid_outline|161826000|49547000|488997e9-1c52-4fa8-9a58-28bba4a262cb|77b4f55a-cb35-45de-9968-de831d5ef6ca",
-          ""
-        ],
-        [
-          "invalid_outline|172494000|30751000|a6d2591f-0f37-48c7-8e37-f79ba76617bf|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_edge_clearance|185000000|55700000|92b2c6d2-210d-4d69-9e0b-38e01113bede|27f42e91-5b56-4367-b58f-56d213991e00",
-          ""
-        ],
-        [
-          "silk_edge_clearance|185000000|61300000|92b2c6d2-210d-4d69-9e0b-38e01113bede|aa242ace-e1dc-4acf-8d27-a10ed97def83",
-          ""
-        ],
-        [
-          "silk_over_copper|172000000|56731371|8a12f5e1-8130-4558-9479-a98daa2e9a18|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_over_copper|173233351|55430743|081c06cc-8e1f-4063-b07b-9fa91814b136|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_over_copper|173233351|55430743|4d62721b-ef2c-46d9-8f39-f28db6033959|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_over_copper|174219827|61550000|8c093ea0-dbc9-4d8b-81ac-5c1f72af095d|00000000-0000-0000-0000-000000000000",
+          "silk_over_copper|176319827|61550000|8c093ea0-dbc9-4d8b-81ac-5c1f72af095d|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -568,8 +528,8 @@
     "last_paths": {
       "gencad": "",
       "idf": "",
-      "netlist": "",
-      "plot": "",
+      "netlist": "lib/custom/",
+      "plot": "gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

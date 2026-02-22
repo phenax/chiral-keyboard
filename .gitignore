@@ -5,3 +5,5 @@
 fp-info-cache
 *.log
 pcb/#auto_saved_files#
+pcb/gerber/
+pcb/chiral-backups/
