@@ -7,8 +7,9 @@ pcb-drc:
 
 pcb-export:
   #!/usr/bin/env sh
-  rm ./pcb/chiral-keyboard.zip
+  rm -rf ./pcb/chiral-keyboard.zip ./pcb/gerber
   kicad-cli pcb export gerbers --output ./pcb/gerber/chiral-keyboard ./pcb/chiral.kicad_pcb
+  kicad-cli pcb export drill --output ./pcb/gerber/chiral-keyboard ./pcb/chiral.kicad_pcb
   cd ./pcb/gerber
   zip -r ../chiral-keyboard.zip ./chiral-keyboard
 
