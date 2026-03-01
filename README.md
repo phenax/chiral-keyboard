@@ -1,0 +1,25 @@
+# Chiral keyboard (WIP)
+
+Custom ortholinear split keyboard designed for my tiny hands running on RP2040 zero.
+
+
+## PCB
+
+### Generate gerber files
+```
+just gerbers
+```
+
+This will generate gerber zip file in `pcb/chiral-keyboard.zip`
+
+### Design
+
+![pcb](./pcb.svg)
+
+![schematic](./chiral.svg)
+
+
+## Resources
+Kicad libraries used here:
+- RP2040 zero sym and footprint - https://github.com/dj505/RP2040-Zero-KiCAD
+- Keyswitch footprints - https://github.com/daprice/keyswitches.pretty
