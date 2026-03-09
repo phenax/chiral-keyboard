@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "a8fe5055-b15e-4afb-8dfc-764d9175cede")
-	(paper "A4")
+	(paper "A2")
 	(title_block
 		(title "Chiral Keyboard")
 	)
@@ -1298,6 +1298,12 @@
 		(uuid "00cbca1a-2938-4226-8677-a9a1460b8bf8")
 	)
 	(junction
+		(at 144.78 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09256769-f98d-4248-8175-05198f186ae8")
+	)
+	(junction
 		(at 144.78 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1322,10 +1328,46 @@
 		(uuid "1a240252-0d39-438d-bea4-3f61ba4e7567")
 	)
 	(junction
+		(at 121.92 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b0da003-8dd7-445e-8f8a-956df9c8752b")
+	)
+	(junction
+		(at 63.5 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1bed2352-8ce8-48c8-b9bb-5e69d8e2de0d")
+	)
+	(junction
+		(at 167.64 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1cad2b84-31be-458a-88a5-43b319954419")
+	)
+	(junction
+		(at 63.5 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20892d0f-3a44-4e7f-a3bb-6a3a887f72d0")
+	)
+	(junction
 		(at 109.22 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2480a6e3-2072-439b-b396-7159f6e2bad8")
+	)
+	(junction
+		(at 109.22 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24af4178-a4b7-4da0-a7ff-6535bc6cb0f8")
+	)
+	(junction
+		(at 144.78 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "250199e8-1ea7-4045-aae5-4dc5522ef246")
 	)
 	(junction
 		(at 167.64 85.09)
@@ -1346,6 +1388,24 @@
 		(uuid "339d16cf-850e-49b6-8aaa-10709a58c10a")
 	)
 	(junction
+		(at 86.36 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3448ca0a-541a-4c13-bba2-e3cdac891dd1")
+	)
+	(junction
+		(at 154.94 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34e181f7-aafd-4c6a-bf2f-9fd526e35edf")
+	)
+	(junction
+		(at 99.06 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40a6f0f1-503c-406e-80d1-1d1e323536ff")
+	)
+	(junction
 		(at 121.92 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1358,16 +1418,46 @@
 		(uuid "4dd4a2d8-a74d-43d1-b774-8a7a45b0af29")
 	)
 	(junction
+		(at 132.08 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4eeca836-5861-4220-8c5a-9e996a3cf9a0")
+	)
+	(junction
 		(at 63.5 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4fffda01-d49e-42c9-9e78-482637b4d9b1")
 	)
 	(junction
+		(at 132.08 232.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56e62e6e-1add-45f8-abff-c325009f90e6")
+	)
+	(junction
+		(at 109.22 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5836c76b-a9fe-4cc1-9158-a4c545335db9")
+	)
+	(junction
+		(at 63.5 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a6a4501-7f4e-408c-a925-c9c9ed94af65")
+	)
+	(junction
 		(at 76.2 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5dec0e86-d611-4440-9fbd-0446a6273443")
+	)
+	(junction
+		(at 132.08 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60bdffdc-508a-4eec-a5ad-d08a7d873336")
 	)
 	(junction
 		(at 86.36 92.71)
@@ -1380,6 +1470,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "674c75fe-74a0-42f7-b83b-f417610efa27")
+	)
+	(junction
+		(at 154.94 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "697d39ce-1d75-4642-acc0-269aa0dbee17")
+	)
+	(junction
+		(at 86.36 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ef43679-d468-4980-8908-04f9514135df")
 	)
 	(junction
 		(at 99.06 104.14)
@@ -1400,10 +1502,28 @@
 		(uuid "7a0aa203-473b-4d09-a53d-d777b406376b")
 	)
 	(junction
+		(at 109.22 232.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c946dfd-395c-4af8-8c1e-15cb81aa9832")
+	)
+	(junction
 		(at 144.78 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f389f7a-6064-4015-a6fa-747943833535")
+	)
+	(junction
+		(at 121.92 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "814c7d18-aed0-49f4-a62e-e72d9b518f39")
+	)
+	(junction
+		(at 167.64 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8308b307-8b10-4283-afae-fcf04d2fcb12")
 	)
 	(junction
 		(at 121.92 66.04)
@@ -1424,10 +1544,34 @@
 		(uuid "8c0d0094-df53-4a10-ade0-d14abc6c66e4")
 	)
 	(junction
+		(at 63.5 232.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8fa3184c-9237-4fa3-afdf-1c19017728fc")
+	)
+	(junction
 		(at 167.64 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9467d4e9-0cec-45bd-90f4-f8e2d03fff31")
+	)
+	(junction
+		(at 86.36 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95a7dc96-6b47-4e2d-ba30-e4018b6311df")
+	)
+	(junction
+		(at 109.22 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e8f51ee-5e55-4087-a796-5b6c2a0f63cc")
+	)
+	(junction
+		(at 132.08 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0c756a9-aefd-46d5-8c12-b6e212ed62d3")
 	)
 	(junction
 		(at 86.36 111.76)
@@ -1454,10 +1598,28 @@
 		(uuid "a7cc46b6-6334-4e3a-9857-6360e9e4863e")
 	)
 	(junction
+		(at 144.78 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a94a686a-8515-468c-8341-1097e96e96f6")
+	)
+	(junction
+		(at 121.92 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0966c3a-6c86-48d0-b9b0-1cbd02ec7748")
+	)
+	(junction
 		(at 132.08 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0a4501e-75d3-4c06-a056-2150d702ebc1")
+	)
+	(junction
+		(at 154.94 232.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b200b2b8-4b70-4d9a-9d76-c54e68167b81")
 	)
 	(junction
 		(at 154.94 130.81)
@@ -1466,16 +1628,52 @@
 		(uuid "b2100836-a6c4-4bd2-beb6-ac5292eb4ef6")
 	)
 	(junction
+		(at 76.2 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b45ace1a-d8c8-401c-bbbc-31b264cb69ed")
+	)
+	(junction
 		(at 76.2 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bdde70c0-2944-439a-b5b5-ce9017fd3745")
 	)
 	(junction
+		(at 76.2 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c1c96ec6-75b7-4b77-ac5e-ff6029ec356a")
+	)
+	(junction
 		(at 109.22 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c78e49f2-6bbf-4d85-94c6-8161efcb35e4")
+	)
+	(junction
+		(at 99.06 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca4dd9b4-2e97-40d5-b82b-96d8611a05c2")
+	)
+	(junction
+		(at 76.2 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d21bfceb-8bfd-4c82-98e9-3e96d51bed25")
+	)
+	(junction
+		(at 86.36 232.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d23957d7-ae2f-42a4-9e05-605ae8ef5853")
+	)
+	(junction
+		(at 53.34 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d587858b-309b-4da9-9bd1-5d2b3acc363f")
 	)
 	(junction
 		(at 53.34 104.14)
@@ -1496,6 +1694,12 @@
 		(uuid "dbff8c0a-f63d-4db9-9fd7-6e6afdd3175e")
 	)
 	(junction
+		(at 248.92 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc5fc6a3-e335-4575-820a-6db43b23e2d7")
+	)
+	(junction
 		(at 53.34 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1508,16 +1712,56 @@
 		(uuid "e1a0107d-f09d-4df6-a7ef-57ebf06b9adc")
 	)
 	(junction
+		(at 53.34 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2a9140f-1023-4c60-b99b-258d148a244b")
+	)
+	(junction
+		(at 99.06 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eaf8a26b-6ce0-4e30-bca7-6a80b480687a")
+	)
+	(junction
+		(at 154.94 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed241bf7-022b-4a78-8be7-dfa7168bebdd")
+	)
+	(junction
 		(at 99.06 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5758183-557c-44bd-b125-e150495cace3")
 	)
 	(junction
+		(at 53.34 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "faab9130-8db9-4b13-9423-9faa8ee110bb")
+	)
+	(junction
+		(at 167.64 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd5cc93e-fb57-4155-9154-3f481d235307")
+	)
+	(junction
 		(at 132.08 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ffe2074c-2ef8-438a-ab1f-436857e53f63")
+	)
+	(wire
+		(pts
+			(xy 240.03 182.88) (xy 238.76 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0358b27d-c80b-4769-a46e-4c7c1fcf06ea")
 	)
 	(wire
 		(pts
@@ -1541,6 +1785,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 193.04) (xy 208.28 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05c513bc-8aae-4797-b42c-08435cd2cf09")
+	)
+	(wire
+		(pts
 			(xy 167.64 85.09) (xy 167.64 104.14)
 		)
 		(stroke
@@ -1558,6 +1812,16 @@
 			(type default)
 		)
 		(uuid "07cf792e-f035-4a5e-a204-dc17785f48fa")
+	)
+	(wire
+		(pts
+			(xy 99.06 205.74) (xy 99.06 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "080e0c49-31ef-4b78-a787-b2fda6a69aeb")
 	)
 	(wire
 		(pts
@@ -1581,6 +1845,116 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 182.88) (xy 208.28 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d6fc61c-9d22-406e-8f26-0ca6e59f45c7")
+	)
+	(wire
+		(pts
+			(xy 86.36 232.41) (xy 109.22 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e5ae54e-3f16-497f-9055-1b3e0eca5d9c")
+	)
+	(wire
+		(pts
+			(xy 240.03 182.88) (xy 240.03 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fc8ddbc-5874-4728-a5ab-c2a17eca8166")
+	)
+	(wire
+		(pts
+			(xy 121.92 205.74) (xy 121.92 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1025d060-39bd-4706-a5b4-86ae47d488d6")
+	)
+	(wire
+		(pts
+			(xy 154.94 213.36) (xy 177.8 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1308bdfa-b779-4585-bc1a-23491e54c69d")
+	)
+	(wire
+		(pts
+			(xy 63.5 251.46) (xy 86.36 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "139e6f00-1e53-4441-ba03-da2cdc6ef33b")
+	)
+	(wire
+		(pts
+			(xy 167.64 224.79) (xy 167.64 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13f33b48-2fef-4cbc-bd2a-1fecbe2caffc")
+	)
+	(wire
+		(pts
+			(xy 35.56 213.36) (xy 63.5 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1633c465-506d-467d-a5d9-3fff6f4961a2")
+	)
+	(wire
+		(pts
+			(xy 167.64 168.91) (xy 167.64 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1906cc77-a91e-4876-80b5-d4869eb27d11")
+	)
+	(wire
+		(pts
+			(xy 53.34 205.74) (xy 53.34 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19407ed3-05aa-4fea-90c6-ba31054a7828")
+	)
+	(wire
+		(pts
+			(xy 121.92 168.91) (xy 121.92 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b6dc539-89c5-4833-a3ff-9d35ca3d2738")
+	)
+	(wire
+		(pts
 			(xy 220.98 88.9) (xy 220.98 93.98)
 		)
 		(stroke
@@ -1588,6 +1962,56 @@
 			(type default)
 		)
 		(uuid "1c534f00-f454-4401-b951-c4a9b0f8c8b3")
+	)
+	(wire
+		(pts
+			(xy 63.5 213.36) (xy 86.36 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cc3c67c-2189-4bc7-bd51-1e39877897f0")
+	)
+	(wire
+		(pts
+			(xy 203.2 190.5) (xy 208.28 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "208dedfb-421b-4d1e-b01a-cb010638a0b6")
+	)
+	(wire
+		(pts
+			(xy 223.52 209.55) (xy 223.52 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "214cd3e5-76bb-4e96-a41e-794d89400cfa")
+	)
+	(wire
+		(pts
+			(xy 76.2 186.69) (xy 76.2 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21d6b064-f02c-4b1b-a38c-cca7c321510b")
+	)
+	(wire
+		(pts
+			(xy 35.56 251.46) (xy 63.5 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22c21894-303e-460a-8aa3-16b81c1ebcde")
 	)
 	(wire
 		(pts
@@ -1618,6 +2042,26 @@
 			(type default)
 		)
 		(uuid "24bcb6b0-e8da-49e8-8a72-9b3249331457")
+	)
+	(wire
+		(pts
+			(xy 76.2 224.79) (xy 76.2 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "250eb76e-b223-4697-a0b2-aef61ffbbde8")
+	)
+	(wire
+		(pts
+			(xy 205.74 180.34) (xy 208.28 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25d1e80c-e8ea-4916-b58e-d4da9b2830fd")
 	)
 	(wire
 		(pts
@@ -1661,6 +2105,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 251.46) (xy 177.8 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "309400e6-f79f-4571-b8d0-760258787023")
+	)
+	(wire
+		(pts
 			(xy 154.94 130.81) (xy 177.8 130.81)
 		)
 		(stroke
@@ -1671,7 +2125,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 62.23) (xy 208.28 62.23)
+			(xy 193.04 62.23) (xy 208.28 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1698,6 +2152,26 @@
 			(type default)
 		)
 		(uuid "38a70b33-f339-4bfd-8845-711bec86f621")
+	)
+	(wire
+		(pts
+			(xy 132.08 232.41) (xy 154.94 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38d8087e-0dfe-448a-9fc5-e774b398df38")
+	)
+	(wire
+		(pts
+			(xy 121.92 186.69) (xy 121.92 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b4a779f-7fb4-4b1b-8cc7-9a62324eb05b")
 	)
 	(wire
 		(pts
@@ -1731,6 +2205,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 232.41) (xy 86.36 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dfd69d4-995a-4018-ba27-3cfe4468ba83")
+	)
+	(wire
+		(pts
 			(xy 203.2 77.47) (xy 208.28 77.47)
 		)
 		(stroke
@@ -1738,6 +2222,16 @@
 			(type default)
 		)
 		(uuid "409c512d-781f-44f8-83df-50efa44c92ae")
+	)
+	(wire
+		(pts
+			(xy 121.92 224.79) (xy 121.92 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42963a9d-b854-40a3-a355-9cfec50f3666")
 	)
 	(wire
 		(pts
@@ -1761,6 +2255,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 251.46) (xy 132.08 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46e2cb91-dec7-4715-8f43-76c01dc336f9")
+	)
+	(wire
+		(pts
 			(xy 86.36 92.71) (xy 109.22 92.71)
 		)
 		(stroke
@@ -1768,6 +2272,26 @@
 			(type default)
 		)
 		(uuid "49dc4e60-780b-44df-bb45-6436accb3f81")
+	)
+	(wire
+		(pts
+			(xy 109.22 213.36) (xy 132.08 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c825cbc-893a-4c2f-b40e-80003c178d1d")
+	)
+	(wire
+		(pts
+			(xy 144.78 205.74) (xy 144.78 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d013d7d-5e8e-405f-9542-328b53f5bd82")
 	)
 	(wire
 		(pts
@@ -1791,6 +2315,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 168.91) (xy 76.2 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54c1c2c3-3aef-45d1-a2ba-d46c62dc973c")
+	)
+	(wire
+		(pts
 			(xy 203.2 69.85) (xy 208.28 69.85)
 		)
 		(stroke
@@ -1798,6 +2332,16 @@
 			(type default)
 		)
 		(uuid "5764d66d-73d1-4ef6-8d70-f5bdc66ff688")
+	)
+	(wire
+		(pts
+			(xy 154.94 232.41) (xy 177.8 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57ad7971-5eb0-4808-8ea2-e1eade4303f9")
 	)
 	(wire
 		(pts
@@ -1821,6 +2365,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 170.18) (xy 242.57 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d79c243-8f52-4908-a35a-c71a290fb8b5")
+	)
+	(wire
+		(pts
 			(xy 203.2 59.69) (xy 208.28 59.69)
 		)
 		(stroke
@@ -1831,7 +2385,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 62.23) (xy 238.76 63.5)
+			(xy 240.03 62.23) (xy 240.03 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1861,6 +2415,46 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 251.46) (xy 109.22 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64226bd4-de7f-4146-a24a-722cd766d4b7")
+	)
+	(wire
+		(pts
+			(xy 76.2 205.74) (xy 76.2 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "672da381-c8f8-4950-8662-3d47e82a406b")
+	)
+	(wire
+		(pts
+			(xy 53.34 186.69) (xy 53.34 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69e263c3-bc1f-45ea-a19a-a5a2ac1821e3")
+	)
+	(wire
+		(pts
+			(xy 35.56 232.41) (xy 63.5 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b405bb6-2e63-4a94-a60b-ac44427a9c74")
+	)
+	(wire
+		(pts
 			(xy 53.34 66.04) (xy 53.34 85.09)
 		)
 		(stroke
@@ -1868,6 +2462,36 @@
 			(type default)
 		)
 		(uuid "6b4f21d4-1606-4461-9e14-48df3dd2f9d0")
+	)
+	(wire
+		(pts
+			(xy 53.34 224.79) (xy 53.34 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "700c8c5a-ec43-4526-82e7-2ba1b04b5887")
+	)
+	(wire
+		(pts
+			(xy 203.2 198.12) (xy 208.28 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70aebf74-4696-40f0-b198-28b60010e337")
+	)
+	(wire
+		(pts
+			(xy 109.22 232.41) (xy 132.08 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "711512ac-97fb-46d6-b1ac-a12d86afe709")
 	)
 	(wire
 		(pts
@@ -1888,6 +2512,16 @@
 			(type default)
 		)
 		(uuid "79d9994e-aadb-4c07-9b7b-bcb7bd1869ea")
+	)
+	(wire
+		(pts
+			(xy 154.94 194.31) (xy 177.8 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79f767f8-3c69-4a81-b511-a69cc1f9683d")
 	)
 	(wire
 		(pts
@@ -1931,6 +2565,26 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 251.46) (xy 154.94 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b395487-cf48-42d3-ac77-54d34dc4648e")
+	)
+	(wire
+		(pts
+			(xy 86.36 194.31) (xy 109.22 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d186c0b-e770-4e88-be60-96419ca6bfde")
+	)
+	(wire
+		(pts
 			(xy 203.2 67.31) (xy 208.28 67.31)
 		)
 		(stroke
@@ -1951,6 +2605,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 224.79) (xy 99.06 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "925cb25b-95bd-47cc-a9a9-c1acd0e1a47f")
+	)
+	(wire
+		(pts
 			(xy 53.34 85.09) (xy 53.34 104.14)
 		)
 		(stroke
@@ -1958,6 +2622,26 @@
 			(type default)
 		)
 		(uuid "9267b24f-8710-424f-9523-47a687c27235")
+	)
+	(wire
+		(pts
+			(xy 99.06 168.91) (xy 99.06 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94385776-1d7f-4d08-9aa7-4da4c502ee70")
+	)
+	(wire
+		(pts
+			(xy 220.98 209.55) (xy 220.98 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96a97046-d85b-4985-ae7b-faff195f71f1")
 	)
 	(wire
 		(pts
@@ -1978,6 +2662,26 @@
 			(type default)
 		)
 		(uuid "98430bab-3fa6-4bb7-8046-97651120dca4")
+	)
+	(wire
+		(pts
+			(xy 99.06 186.69) (xy 99.06 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a6532ac-2381-4430-a496-b145c26fcc8f")
+	)
+	(wire
+		(pts
+			(xy 167.64 205.74) (xy 167.64 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a8c0e1c-5706-44e1-ab9a-dcb14c7c09f7")
 	)
 	(wire
 		(pts
@@ -2011,6 +2715,26 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 224.79) (xy 144.78 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a218b9c9-f54d-477b-93bc-fa3ae28f9fb2")
+	)
+	(wire
+		(pts
+			(xy 132.08 194.31) (xy 154.94 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6f60a8e-27da-4d28-a6d0-1916c48f54cd")
+	)
+	(wire
+		(pts
 			(xy 109.22 92.71) (xy 132.08 92.71)
 		)
 		(stroke
@@ -2021,6 +2745,26 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 176.53) (xy 245.11 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8bae8ed-3f74-4c47-b2ab-6e038b2ea6cc")
+	)
+	(wire
+		(pts
+			(xy 132.08 213.36) (xy 154.94 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a96a1201-27c1-4d2d-8b83-1e82bca253c0")
+	)
+	(wire
+		(pts
 			(xy 154.94 111.76) (xy 177.8 111.76)
 		)
 		(stroke
@@ -2028,6 +2772,36 @@
 			(type default)
 		)
 		(uuid "aab12525-aa1f-4b40-9f92-6d377e609d77")
+	)
+	(wire
+		(pts
+			(xy 203.2 187.96) (xy 208.28 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab14a355-1606-40e9-9f3b-d16ef6091af2")
+	)
+	(wire
+		(pts
+			(xy 144.78 186.69) (xy 144.78 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac55b5e3-f17e-46bf-8d35-4189f53bc974")
+	)
+	(wire
+		(pts
+			(xy 35.56 194.31) (xy 63.5 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1d77793-6f74-41b6-8c89-198d113a1dae")
 	)
 	(wire
 		(pts
@@ -2051,6 +2825,26 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 186.69) (xy 167.64 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b66536c5-3d3d-442f-8b02-b1eb710223ce")
+	)
+	(wire
+		(pts
+			(xy 218.44 209.55) (xy 218.44 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b841ca1e-351b-4a65-ba83-b2f216c17f4f")
+	)
+	(wire
+		(pts
 			(xy 35.56 92.71) (xy 63.5 92.71)
 		)
 		(stroke
@@ -2058,6 +2852,16 @@
 			(type default)
 		)
 		(uuid "b8d43c0f-39ea-4317-b789-4a3c15efa647")
+	)
+	(wire
+		(pts
+			(xy 203.2 200.66) (xy 208.28 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8effe66-0315-4f67-92e8-3859dedcb13e")
 	)
 	(wire
 		(pts
@@ -2091,7 +2895,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 63.5) (xy 248.92 63.5)
+			(xy 240.03 63.5) (xy 248.92 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2111,6 +2915,26 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 184.15) (xy 248.92 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9291bc2-a7b0-4ccc-9c26-6b1cc4ad2ccb")
+	)
+	(wire
+		(pts
+			(xy 250.19 184.15) (xy 248.92 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc4d6066-44d8-47d5-ac49-c2ac1ccc1dae")
+	)
+	(wire
+		(pts
 			(xy 154.94 92.71) (xy 177.8 92.71)
 		)
 		(stroke
@@ -2118,6 +2942,16 @@
 			(type default)
 		)
 		(uuid "cfd45782-3c60-4a62-b01a-b6ef1187d398")
+	)
+	(wire
+		(pts
+			(xy 226.06 209.55) (xy 226.06 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfef70fe-7eca-45c6-b287-349e37b7f1ce")
 	)
 	(wire
 		(pts
@@ -2151,6 +2985,56 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 194.31) (xy 132.08 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db2177b3-ef39-4d8b-8da4-02b6b670d299")
+	)
+	(wire
+		(pts
+			(xy 240.03 62.23) (xy 238.76 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc2e73d0-1f5d-476c-89d1-a762adaec179")
+	)
+	(wire
+		(pts
+			(xy 144.78 168.91) (xy 144.78 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de50daaf-7b1f-4b80-9d60-653827feb2dd")
+	)
+	(wire
+		(pts
+			(xy 242.57 189.23) (xy 248.92 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e213cc55-831e-4d30-b904-269e25b44d8d")
+	)
+	(wire
+		(pts
+			(xy 205.74 180.34) (xy 205.74 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e33f0271-7b1e-49cb-afdd-2d884ae71b34")
+	)
+	(wire
+		(pts
 			(xy 63.5 111.76) (xy 86.36 111.76)
 		)
 		(stroke
@@ -2161,6 +3045,26 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 194.31) (xy 86.36 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e59e9f8b-272f-4a2c-9024-d71486210d59")
+	)
+	(wire
+		(pts
+			(xy 248.92 181.61) (xy 248.92 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea93d94e-861b-4d21-a6f6-076dc0cda7ff")
+	)
+	(wire
+		(pts
 			(xy 248.92 60.96) (xy 248.92 55.88)
 		)
 		(stroke
@@ -2168,6 +3072,26 @@
 			(type default)
 		)
 		(uuid "ecb58384-2209-4242-a1a3-d12622c58d0b")
+	)
+	(wire
+		(pts
+			(xy 53.34 168.91) (xy 53.34 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0617b38-bfee-487c-a000-22b4ce26ea9c")
+	)
+	(wire
+		(pts
+			(xy 205.74 170.18) (xy 242.57 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f337cab4-fed3-4850-8cdd-cb52eb7d55e9")
 	)
 	(wire
 		(pts
@@ -2191,6 +3115,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 195.58) (xy 208.28 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7e155f8-a15f-4c94-b4e2-5184f6324375")
+	)
+	(wire
+		(pts
 			(xy 121.92 48.26) (xy 121.92 66.04)
 		)
 		(stroke
@@ -2199,7 +3133,61 @@
 		)
 		(uuid "fa31c57d-5db6-404f-a5a3-a785f42d6899")
 	)
-	(global_label "R4"
+	(wire
+		(pts
+			(xy 86.36 213.36) (xy 109.22 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcb2674a-96cd-40ad-bc62-39498b67840c")
+	)
+	(global_label "R2.r"
+		(shape input)
+		(at 35.56 232.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "0213a805-7d68-43c4-aacf-9abbecd17b7a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 30.0757 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C1.r"
+		(shape input)
+		(at 167.64 168.91 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "0af0ab44-9f7b-45b4-8e61-5e264fbb9e06")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 163.4257 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "R4.l"
 		(shape input)
 		(at 226.06 93.98 270)
 		(fields_autoplaced yes)
@@ -2211,7 +3199,7 @@
 		)
 		(uuid "23dfb06a-aa4f-4a44-9ac2-b0fe20730c36")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 226.06 98.3515 90)
+			(at 226.06 99.3675 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2221,7 +3209,29 @@
 			)
 		)
 	)
-	(global_label "C2"
+	(global_label "R3.r"
+		(shape input)
+		(at 223.52 214.63 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "260012a9-48a5-4f60-98f4-8458ce3f60bc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.52 220.1143 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C2.l"
 		(shape input)
 		(at 203.2 69.85 180)
 		(fields_autoplaced yes)
@@ -2233,7 +3243,7 @@
 		)
 		(uuid "27b8cadc-a9b6-4712-8fbb-290dca928202")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.8285 69.85 0)
+			(at 197.8125 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2243,7 +3253,7 @@
 			)
 		)
 	)
-	(global_label "C4"
+	(global_label "C4.l"
 		(shape input)
 		(at 203.2 74.93 180)
 		(fields_autoplaced yes)
@@ -2255,7 +3265,7 @@
 		)
 		(uuid "2a4dc109-9bea-4d7a-99ba-0c8a9a1ff8a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.8285 74.93 0)
+			(at 197.8125 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2265,7 +3275,7 @@
 			)
 		)
 	)
-	(global_label "R2"
+	(global_label "R2.l"
 		(shape input)
 		(at 35.56 92.71 180)
 		(fields_autoplaced yes)
@@ -2277,7 +3287,7 @@
 		)
 		(uuid "2edf184e-ff5b-4c5d-93ac-af2cb54c0f2f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.1885 92.71 0)
+			(at 30.1725 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2287,7 +3297,73 @@
 			)
 		)
 	)
-	(global_label "C4"
+	(global_label "C5.r"
+		(shape input)
+		(at 203.2 198.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "31a7d2f5-ef8b-4a4b-95bf-3072b327d69f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 197.7157 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C6.r"
+		(shape input)
+		(at 53.34 168.91 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "3770c16b-5a95-43d9-a66c-caa95342f9bb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.34 163.4257 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C4.r"
+		(shape input)
+		(at 203.2 195.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "3ad9e659-d315-477d-be2e-ef4b48f668fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 197.7157 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C4.l"
 		(shape input)
 		(at 121.92 48.26 90)
 		(fields_autoplaced yes)
@@ -2299,7 +3375,7 @@
 		)
 		(uuid "3f685469-26a0-4dd2-9ef0-97e795480ce2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.92 43.8885 90)
+			(at 121.92 42.8725 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2309,7 +3385,7 @@
 			)
 		)
 	)
-	(global_label "C3"
+	(global_label "C3.l"
 		(shape input)
 		(at 203.2 72.39 180)
 		(fields_autoplaced yes)
@@ -2321,7 +3397,7 @@
 		)
 		(uuid "46fbf9e0-f918-4ba7-ba66-3caf703ce8c1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.8285 72.39 0)
+			(at 197.8125 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2331,7 +3407,183 @@
 			)
 		)
 	)
-	(global_label "R3"
+	(global_label "R3.r"
+		(shape input)
+		(at 35.56 213.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "4ff3f2ef-eac8-4683-84ed-9eb3c3070cea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 30.0757 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C3.r"
+		(shape input)
+		(at 203.2 193.04 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "58d55a2c-3b35-4170-b5a9-656a02e38d84")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 197.7157 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "R2.r"
+		(shape input)
+		(at 220.98 214.63 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "5dafbc87-f5f7-4732-ae5d-90373ec37484")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.98 220.1143 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C2.r"
+		(shape input)
+		(at 203.2 190.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "683dec9f-4c9c-4b72-b474-3977bfa83793")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 197.7157 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "R4.r"
+		(shape input)
+		(at 35.56 194.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "69c49b49-1f64-4b9e-a2b2-fc19d10c95c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 30.0757 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C4.r"
+		(shape input)
+		(at 99.06 168.91 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "6ae2c343-596d-4381-b7de-562f9eea10b8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.06 163.4257 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "R4.r"
+		(shape input)
+		(at 226.06 214.63 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "71605181-003b-4f41-bfa8-c23e75df420a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.06 220.1143 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "R1.r"
+		(shape input)
+		(at 35.56 251.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "76399222-5651-4dc4-b509-8de2d12d3419")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 30.0757 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "R3.l"
 		(shape input)
 		(at 35.56 111.76 180)
 		(fields_autoplaced yes)
@@ -2343,7 +3595,7 @@
 		)
 		(uuid "7b81ca45-a4dd-414a-baf6-ce9f52944e0e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.1885 111.76 0)
+			(at 30.1725 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2353,7 +3605,7 @@
 			)
 		)
 	)
-	(global_label "R1"
+	(global_label "R1.l"
 		(shape input)
 		(at 35.56 73.66 180)
 		(fields_autoplaced yes)
@@ -2365,7 +3617,7 @@
 		)
 		(uuid "7fa06d26-faeb-44a8-ac06-4e34bb553738")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.1885 73.66 0)
+			(at 30.1725 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2375,7 +3627,7 @@
 			)
 		)
 	)
-	(global_label "R3"
+	(global_label "R3.l"
 		(shape input)
 		(at 223.52 93.98 270)
 		(fields_autoplaced yes)
@@ -2387,7 +3639,7 @@
 		)
 		(uuid "81b1684e-2c89-460e-82d4-f52f1f9d2757")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.52 98.3515 90)
+			(at 223.52 99.3675 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2397,7 +3649,29 @@
 			)
 		)
 	)
-	(global_label "C6"
+	(global_label "C6.r"
+		(shape input)
+		(at 203.2 200.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "8852d0b9-1e61-4d8d-aa14-1179b3ad6d2e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 197.7157 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C6.l"
 		(shape input)
 		(at 203.2 80.01 180)
 		(fields_autoplaced yes)
@@ -2409,7 +3683,7 @@
 		)
 		(uuid "8e9b0a10-51d9-4fa0-96cb-01af1d04b337")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.8285 80.01 0)
+			(at 197.8125 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2419,7 +3693,7 @@
 			)
 		)
 	)
-	(global_label "C3"
+	(global_label "C3.l"
 		(shape input)
 		(at 99.06 48.26 90)
 		(fields_autoplaced yes)
@@ -2431,7 +3705,7 @@
 		)
 		(uuid "9f90711c-44b6-42f8-a349-d2ffc1fe28d5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 99.06 43.8885 90)
+			(at 99.06 42.8725 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2441,7 +3715,7 @@
 			)
 		)
 	)
-	(global_label "C1"
+	(global_label "C1.l"
 		(shape input)
 		(at 53.34 48.26 90)
 		(fields_autoplaced yes)
@@ -2453,7 +3727,7 @@
 		)
 		(uuid "a199e0e3-e5bc-4e59-99c1-4086f93b28de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 53.34 43.8885 90)
+			(at 53.34 42.8725 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2463,7 +3737,29 @@
 			)
 		)
 	)
-	(global_label "R2"
+	(global_label "C5.r"
+		(shape input)
+		(at 76.2 168.91 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "acd83a6b-b6ce-478d-98c2-b5ac2ef284a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 163.4257 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "R2.l"
 		(shape input)
 		(at 220.98 93.98 270)
 		(fields_autoplaced yes)
@@ -2475,7 +3771,7 @@
 		)
 		(uuid "ba7b7a5e-6a4a-4312-a15f-c1f69ac0683a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.98 98.3515 90)
+			(at 220.98 99.3675 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2485,7 +3781,7 @@
 			)
 		)
 	)
-	(global_label "C1"
+	(global_label "C1.l"
 		(shape input)
 		(at 203.2 67.31 180)
 		(fields_autoplaced yes)
@@ -2497,7 +3793,7 @@
 		)
 		(uuid "bbf6f86f-6e1c-4ac2-bd01-7434ab49b0d6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.8285 67.31 0)
+			(at 197.8125 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2507,7 +3803,51 @@
 			)
 		)
 	)
-	(global_label "R4"
+	(global_label "C1.r"
+		(shape input)
+		(at 203.2 187.96 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "c769ebac-3523-4e38-88b5-6c3124f11170")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 197.7157 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C2.r"
+		(shape input)
+		(at 144.78 168.91 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d4678fb6-6ca5-4b4c-bf14-6e7d4bcf7248")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.78 163.4257 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "R4.l"
 		(shape input)
 		(at 35.56 130.81 180)
 		(fields_autoplaced yes)
@@ -2519,7 +3859,7 @@
 		)
 		(uuid "d7bc8af3-7c13-4b1c-9dc3-0abd95e59a6a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.1885 130.81 0)
+			(at 30.1725 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2529,7 +3869,7 @@
 			)
 		)
 	)
-	(global_label "C5"
+	(global_label "C5.l"
 		(shape input)
 		(at 144.78 48.26 90)
 		(fields_autoplaced yes)
@@ -2541,7 +3881,7 @@
 		)
 		(uuid "e1fb14c7-e66f-4208-b698-df0e77b15465")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.78 43.8885 90)
+			(at 144.78 42.8725 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2551,7 +3891,7 @@
 			)
 		)
 	)
-	(global_label "C6"
+	(global_label "C6.l"
 		(shape input)
 		(at 167.64 48.26 90)
 		(fields_autoplaced yes)
@@ -2563,7 +3903,7 @@
 		)
 		(uuid "e51d2a4a-2c61-4a0f-82c2-e28102e1a230")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.64 43.8885 90)
+			(at 167.64 42.8725 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2573,7 +3913,7 @@
 			)
 		)
 	)
-	(global_label "C2"
+	(global_label "C2.l"
 		(shape input)
 		(at 76.2 48.26 90)
 		(fields_autoplaced yes)
@@ -2585,7 +3925,7 @@
 		)
 		(uuid "e62e147d-8472-4fe0-bd15-78a13a22ac60")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 43.8885 90)
+			(at 76.2 42.8725 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2595,7 +3935,7 @@
 			)
 		)
 	)
-	(global_label "C5"
+	(global_label "C5.l"
 		(shape input)
 		(at 203.2 77.47 180)
 		(fields_autoplaced yes)
@@ -2607,7 +3947,7 @@
 		)
 		(uuid "ee54aeba-6053-4344-ad70-6b19f2c7a1e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.8285 77.47 0)
+			(at 197.8125 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2617,7 +3957,7 @@
 			)
 		)
 	)
-	(global_label "R1"
+	(global_label "R1.l"
 		(shape input)
 		(at 218.44 93.98 270)
 		(fields_autoplaced yes)
@@ -2629,13 +3969,145 @@
 		)
 		(uuid "f2fa10dc-8cfb-4ed8-bb20-34f4ecae822c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 98.3515 90)
+			(at 218.44 99.3675 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 				(hide yes)
+			)
+		)
+	)
+	(global_label "R1.r"
+		(shape input)
+		(at 218.44 214.63 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "fa3f7cd4-336f-44cd-9839-76e7b0f89b5f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.44 220.1143 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C3.r"
+		(shape input)
+		(at 121.92 168.91 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "fb2eebb2-3970-4960-a3a7-d57705f5df02")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.92 163.4257 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 154.94 247.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04128f1e-9cf0-4dac-ba16-5bb03e48f164")
+		(property "Reference" "D47"
+			(at 157.48 246.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 157.48 248.9199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 154.94 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 154.94 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 154.94 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 154.94 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 154.94 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d5b61291-588b-4df6-8227-140b27d79919")
+		)
+		(pin "1"
+			(uuid "5efb1816-4d87-4d83-aabe-f38b2f2d2ab9")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D47")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -2722,6 +4194,230 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 63.5 247.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "074598a6-692b-4bd1-a687-df43b54e32b6")
+		(property "Reference" "D43"
+			(at 66.04 246.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 66.04 248.9199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 63.5 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 63.5 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 63.5 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 63.5 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 63.5 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "11479701-aed7-4adf-84da-a43bf5e18b66")
+		)
+		(pin "1"
+			(uuid "bb2bd5a8-adbf-4414-8ce0-89b28c63bc6d")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 104.14 205.74 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07bf8b37-b5ec-4a48-84de-4dbbb1772cfb")
+		(property "Reference" "SW33"
+			(at 104.14 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 104.14 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 104.14 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 104.14 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 104.14 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5c644387-aa16-4451-b2c5-0e33c4bebc6b")
+		)
+		(pin "2"
+			(uuid "27d90408-a59e-4423-bb50-8021105df895")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 172.72 243.84 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "09c023bd-1418-4234-a651-2991fd5db25e")
+		(property "Reference" "SW48"
+			(at 172.72 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 172.72 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 172.72 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 172.72 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 172.72 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3025ab98-04bf-4972-9ebc-3857def44970")
+		)
+		(pin "2"
+			(uuid "06354e8b-e277-40ed-a7fa-0566fd0cdeb0")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW48")
 					(unit 1)
 				)
 			)
@@ -2858,6 +4554,74 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 127 243.84 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10da31c7-a9a2-4ee0-a0ad-5a43a817381b")
+		(property "Reference" "SW46"
+			(at 127 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 127 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 127 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 127 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 127 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5c965cf7-1c73-425c-8f17-3319940fcc65")
+		)
+		(pin "2"
+			(uuid "58f4b80f-7b68-4cb2-b206-1ca0874ece09")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW46")
 					(unit 1)
 				)
 			)
@@ -3021,6 +4785,161 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
+		(at 177.8 247.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cba4991-d6a4-4685-b828-30d12eea062a")
+		(property "Reference" "D48"
+			(at 180.34 246.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 180.34 248.9199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 177.8 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 177.8 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 177.8 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 177.8 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 177.8 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1038e628-a0f8-45d4-8bc3-4db09bccc73a")
+		)
+		(pin "1"
+			(uuid "ca80414d-b958-41dc-82b2-f1d57f192f1b")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 193.04 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1f9495f9-6001-40ba-9422-c8069719a0b0")
+		(property "Reference" "#PWR03"
+			(at 193.04 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND1"
+			(at 195.58 184.1499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 193.04 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c8b15f2e-5c19-469a-82c4-ed9ddf2bab1a")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
 		(at 177.8 69.85 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3168,6 +5087,82 @@
 			(project ""
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:AudioJack4")
+		(at 254 186.69 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "227e7990-1b35-475d-bae0-e718cdd880ad")
+		(property "Reference" "J2"
+			(at 262.89 183.5149 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TRRS"
+			(at 262.89 186.0549 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TRRS-4-pin:TRRS-4-pin"
+			(at 254 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 254 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Audio Jack, 4 Poles (TRRS)"
+			(at 254 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "R1"
+			(uuid "09e04160-93ee-4ce2-a888-6d5adb7c6693")
+		)
+		(pin "S"
+			(uuid "e7e5f202-43c1-4351-a92e-9c4166364c51")
+		)
+		(pin "T"
+			(uuid "4df557f9-6f70-4fd9-bdce-313637895760")
+		)
+		(pin "R2"
+			(uuid "ba2350cb-6174-4056-a96a-ca37db46fb5c")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -3350,6 +5345,225 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148")
+		(at 86.36 209.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2796482c-6ca6-4312-8ed2-91cb82a50d9e")
+		(property "Reference" "D32"
+			(at 88.9 208.2799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 88.9 210.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 86.36 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 86.36 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 86.36 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 86.36 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 86.36 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3d1cddf0-5e69-4b0a-b1ce-2409fa7f661c")
+		)
+		(pin "1"
+			(uuid "52014eab-f423-487a-8283-40d1e4751c74")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RP2040-Zero:RP2040-Zero")
+		(at 223.52 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27d75069-2eaa-41a9-90ae-fee1e0b18e2f")
+		(property "Reference" "mcu.r1"
+			(at 223.52 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RP2040-Zero"
+			(at 223.52 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RP2040-Zero:RP2040 Zero"
+			(at 218.44 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "23"
+			(uuid "e069193c-84d7-4803-9ef9-3b5420f17c35")
+		)
+		(pin "11"
+			(uuid "dc3da7ae-c0e6-44de-a80a-f64396e7b7b5")
+		)
+		(pin "12"
+			(uuid "6cf0660c-720c-4609-94fe-553c7711159c")
+		)
+		(pin "15"
+			(uuid "03019929-8cb6-4a0c-b9f9-e8ee8753104b")
+		)
+		(pin "9"
+			(uuid "49921f19-a581-47e3-8a9f-755659c11259")
+		)
+		(pin "13"
+			(uuid "2183df8d-3a81-4eb0-834e-cb8415818b70")
+		)
+		(pin "7"
+			(uuid "3ecdf412-317b-4262-afc4-8566137102c7")
+		)
+		(pin "19"
+			(uuid "a70806f7-d795-4907-84b7-3692477a17d6")
+		)
+		(pin "18"
+			(uuid "6ac6bb0c-e83a-45be-bc2d-2340e1ff3b28")
+		)
+		(pin "14"
+			(uuid "dbc1031c-c596-4c93-8b80-5c16a6295813")
+		)
+		(pin "6"
+			(uuid "b4e4145d-feb2-4885-9fb6-6caaff434338")
+		)
+		(pin "5"
+			(uuid "f61ea8ac-5556-405f-8582-8b6e3900b240")
+		)
+		(pin "20"
+			(uuid "0ede8abb-df4d-4c7f-8685-6e20c7d4bda9")
+		)
+		(pin "2"
+			(uuid "3f14b19a-0e33-4e13-b879-8b333f8f9db0")
+		)
+		(pin "1"
+			(uuid "ad7eba30-a70b-4d39-83f6-5cce77d60935")
+		)
+		(pin "3"
+			(uuid "48d370da-0ea3-4d7f-86c0-5fa70354fb83")
+		)
+		(pin "17"
+			(uuid "7a952d58-eb40-4ac5-8867-e024be6f498a")
+		)
+		(pin "10"
+			(uuid "32c0410e-01db-4aa7-b5b1-c77f8820425b")
+		)
+		(pin "4"
+			(uuid "022d6d45-890d-4be9-808e-9c9dcb53f632")
+		)
+		(pin "21"
+			(uuid "6e323321-0076-4f8f-bb18-f680614a32a9")
+		)
+		(pin "16"
+			(uuid "8d1788b9-20ea-4161-8886-d50eeae5305f")
+		)
+		(pin "22"
+			(uuid "2e62ae6b-b68e-4823-b4d1-c17ab47c760b")
+		)
+		(pin "8"
+			(uuid "3fd642a4-cfd6-4008-b726-8e46d78ba38c")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "mcu.r1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 58.42 104.14 180)
 		(unit 1)
@@ -3412,6 +5626,94 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 132.08 247.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2df31539-8b95-411b-b830-1a9e71aca1f2")
+		(property "Reference" "D46"
+			(at 134.62 246.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 134.62 248.9199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 132.08 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 132.08 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 132.08 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 132.08 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 132.08 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5145584c-2f02-4ce1-8c88-b8fafc4fe6aa")
+		)
+		(pin "1"
+			(uuid "86edad8f-6a84-457c-aa19-01c895d05133")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D46")
 					(unit 1)
 				)
 			)
@@ -3574,6 +5876,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 104.14 243.84 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "37a4dea2-1726-445f-8eed-d20fcdfd99a8")
+		(property "Reference" "SW45"
+			(at 104.14 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 104.14 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 104.14 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 104.14 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 104.14 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "df645d07-71cc-435b-95f4-c2cec3b67dbb")
+		)
+		(pin "2"
+			(uuid "3fb606d2-0d92-4d79-bbfc-8c41182a0a63")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148")
 		(at 63.5 127 90)
 		(unit 1)
@@ -3724,6 +6094,210 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 104.14 224.79 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44043f55-4407-4769-bd06-87324f43b9c0")
+		(property "Reference" "SW39"
+			(at 104.14 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 104.14 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 104.14 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 104.14 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 104.14 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c42092e9-1268-47bb-abc3-66c31ccbace8")
+		)
+		(pin "2"
+			(uuid "f7a30634-bc64-4758-9d5a-bc70225ea2de")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 127 224.79 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44156d86-f6bb-45c6-942b-5be1b130c63a")
+		(property "Reference" "SW40"
+			(at 127 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 127 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 127 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 127 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 127 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2e4aa19c-e491-468f-8d38-cade1dd692f1")
+		)
+		(pin "2"
+			(uuid "1ee4a68a-a619-4bc0-bc42-406bb7d4fe73")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 149.86 205.74 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4492df04-5f00-45d4-a5a5-5109a5120b02")
+		(property "Reference" "SW35"
+			(at 149.86 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 149.86 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 149.86 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 149.86 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ef4e86f3-bfea-40fb-9db4-a4f3be7903e4")
+		)
+		(pin "2"
+			(uuid "9ddc7ca8-3297-4e82-bb78-833e1780c1a9")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW35")
 					(unit 1)
 				)
 			)
@@ -3906,6 +6480,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148")
+		(at 63.5 228.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "476b58e8-4a12-4c2a-9b39-b92b3f3d4b73")
+		(property "Reference" "D37"
+			(at 66.04 227.3299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 66.04 229.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 63.5 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 63.5 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 63.5 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 63.5 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 63.5 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f5a31351-edcc-4f73-ac56-5885ea763247")
+		)
+		(pin "1"
+			(uuid "b3881327-cf7e-4a0b-8150-08a00951abee")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 81.28 66.04 180)
 		(unit 1)
@@ -3968,6 +6630,73 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 245.11 176.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51a453de-b073-4f89-a4bf-c024bc454836")
+		(property "Reference" "#PWR04"
+			(at 245.11 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND1"
+			(at 247.65 177.7999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 245.11 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b5b2fb6a-b4dd-4cf1-937b-7c37280b09cc")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -4056,6 +6785,74 @@
 			(project ""
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 172.72 224.79 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "54ad1981-acb1-4dba-8a02-87dc47af9c22")
+		(property "Reference" "SW42"
+			(at 172.72 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 172.72 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 172.72 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 172.72 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 172.72 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c4702ce0-0048-4be5-8e42-738bb9889fde")
+		)
+		(pin "2"
+			(uuid "48a4ed01-22bc-4d3a-975f-05dd6efd1a33")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW42")
 					(unit 1)
 				)
 			)
@@ -4232,6 +7029,74 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 58.42 186.69 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a4b0db5-b040-4699-aa01-c3d65a2e4e85")
+		(property "Reference" "SW25"
+			(at 58.42 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 58.42 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 58.42 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 58.42 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "32a005b8-95e7-48d0-8de9-d1d9d1d2840a")
+		)
+		(pin "2"
+			(uuid "b9fa278f-0e02-45c9-be46-ea20f6b5dfff")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW25")
 					(unit 1)
 				)
 			)
@@ -4462,6 +7327,162 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 149.86 224.79 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ece399b-4c09-43e9-b6b6-33b2d158cd08")
+		(property "Reference" "SW41"
+			(at 149.86 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 149.86 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 149.86 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 149.86 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "979e1dcf-d770-4f1c-9e9f-a73b6ac83636")
+		)
+		(pin "2"
+			(uuid "6398f5f2-932e-45c9-862b-d6314272cd8d")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 132.08 190.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ee591f3-7223-4639-97af-a8d230baab7e")
+		(property "Reference" "D28"
+			(at 134.62 189.2299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 134.62 191.7699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 132.08 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 132.08 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 132.08 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 132.08 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 132.08 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9be28c2b-d92b-4503-9900-5bab68648179")
+		)
+		(pin "1"
+			(uuid "295de85e-5d00-4d44-8327-8ec525635b1f")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148")
 		(at 109.22 88.9 90)
 		(unit 1)
@@ -4639,6 +7660,230 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
+		(at 172.72 186.69 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d634442-1ccb-48d2-b2ea-5a32a8ca3de7")
+		(property "Reference" "SW30"
+			(at 172.72 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 172.72 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 172.72 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 172.72 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 172.72 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4242a92c-a0ff-41ee-9d9a-e2ebaf808afd")
+		)
+		(pin "2"
+			(uuid "8912a2d7-2e7d-44ff-80c6-cb21fb379ec0")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 81.28 186.69 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e86fe32-94e8-407d-bb16-d693bf753e8a")
+		(property "Reference" "SW26"
+			(at 81.28 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 81.28 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 81.28 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 81.28 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a98de08e-a73d-445b-aa52-3aa6f6e058cc")
+		)
+		(pin "2"
+			(uuid "abee3c17-0071-41c0-84e7-58f685a0cc8a")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 86.36 228.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f1be605-ac49-4fc5-8636-344e0cedc415")
+		(property "Reference" "D38"
+			(at 88.9 227.3299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 88.9 229.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 86.36 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 86.36 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 86.36 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 86.36 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 86.36 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3bd645c2-3348-4cb7-a167-45da854be8dd")
+		)
+		(pin "1"
+			(uuid "da6523f6-976a-4162-af8e-189198f606c6")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
 		(at 172.72 85.09 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4700,6 +7945,162 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 109.22 209.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "82c72e70-4f94-49d0-965f-309fab85a576")
+		(property "Reference" "D33"
+			(at 111.76 208.2799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 111.76 210.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 109.22 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 109.22 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 109.22 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 109.22 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "10e95188-dac1-4b1e-ab5c-bef600aca2e4")
+		)
+		(pin "1"
+			(uuid "291e6936-46c6-4db2-99ad-b5b51acd02c4")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 58.42 205.74 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "832607c5-21be-4542-9ed9-f8b89598a85a")
+		(property "Reference" "SW31"
+			(at 58.42 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 58.42 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 58.42 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 58.42 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a6a09d58-e0e5-4dd3-acf4-9d07e5518b07")
+		)
+		(pin "2"
+			(uuid "2f0d8c82-5b34-4ce4-a865-5af8f151929c")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW31")
 					(unit 1)
 				)
 			)
@@ -4775,6 +8176,230 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
+		(at 58.42 224.79 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "84fd6a0c-bc6f-4788-ba1d-57f2f4a07992")
+		(property "Reference" "SW37"
+			(at 58.42 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 58.42 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 58.42 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 58.42 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3fcb221f-ad98-4267-9cda-645ea84e99d0")
+		)
+		(pin "2"
+			(uuid "4a3b3850-9708-4c18-9ba8-4741b2315fdb")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 172.72 205.74 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8685eefd-a6f0-4b12-baa7-d289c15cc268")
+		(property "Reference" "SW36"
+			(at 172.72 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 172.72 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 172.72 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 172.72 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 172.72 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f0d3d5bc-42ff-42dc-84e7-382f9021b58b")
+		)
+		(pin "2"
+			(uuid "7d04fac1-738f-45b7-9363-9770f6833442")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 154.94 228.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "86dfa8cb-1a9f-4657-9577-3e0c4d209e95")
+		(property "Reference" "D41"
+			(at 157.48 227.3299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 157.48 229.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 154.94 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 154.94 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 154.94 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 154.94 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 154.94 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2fb7fe18-770f-4c88-abe5-37113527b9a4")
+		)
+		(pin "1"
+			(uuid "14376261-d067-46a6-88e6-6115fe3e08cf")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
 		(at 81.28 123.19 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4836,6 +8461,94 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 109.22 228.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c8d7020-6a9d-4e9c-bfa7-e58bf00cc628")
+		(property "Reference" "D39"
+			(at 111.76 227.3299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 111.76 229.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 109.22 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 109.22 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 109.22 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 109.22 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "57e5e904-d1f8-454a-a032-a7c3f81641fe")
+		)
+		(pin "1"
+			(uuid "3f511f9d-3692-467f-b2c1-2eb01f9cac60")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -4904,6 +8617,162 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 154.94 190.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8da3007b-34fe-45be-8edf-72c65e108807")
+		(property "Reference" "D29"
+			(at 157.48 189.2299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 157.48 191.7699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 154.94 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 154.94 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 154.94 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 154.94 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 154.94 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "25c6f043-22f6-4883-8560-ccaa6c1ec1e1")
+		)
+		(pin "1"
+			(uuid "47bfa454-74db-49c5-80db-b3dbd550a030")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 104.14 186.69 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ebe434d-80ef-4edc-80d1-24bd3a50e884")
+		(property "Reference" "SW27"
+			(at 104.14 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 104.14 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 104.14 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 104.14 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 104.14 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f17d6cb3-65e5-4d1d-90b0-d9394cc1256b")
+		)
+		(pin "2"
+			(uuid "3c67d4da-040e-4591-82c4-3859b8e43d52")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW27")
 					(unit 1)
 				)
 			)
@@ -5067,6 +8936,74 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
+		(at 149.86 243.84 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d9003b9-f0b1-41ba-a3bd-3375b86fb417")
+		(property "Reference" "SW47"
+			(at 149.86 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 149.86 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 149.86 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 149.86 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9aeb804e-0d3f-419e-942f-5a9265117716")
+		)
+		(pin "2"
+			(uuid "fc6879a7-8d47-411b-a2a3-f56d38f66855")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
 		(at 81.28 104.14 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5128,6 +9065,94 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 63.5 209.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a19b6adc-629b-465c-9fc6-47874a9e6de6")
+		(property "Reference" "D31"
+			(at 66.04 208.2799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 66.04 210.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 63.5 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 63.5 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 63.5 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 63.5 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 63.5 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d46d319d-ce55-4a49-a4c4-5108bc495184")
+		)
+		(pin "1"
+			(uuid "b4570b08-69e3-46ba-9b3d-3f102f84f389")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -5210,6 +9235,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148")
+		(at 109.22 247.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9696ea6-e8da-40a0-a29d-5b2f64c56933")
+		(property "Reference" "D45"
+			(at 111.76 246.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 111.76 248.9199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 109.22 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 109.22 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 109.22 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 109.22 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7fe9c699-8d1d-48fe-aefe-1fe401212152")
+		)
+		(pin "1"
+			(uuid "c50117e4-bc4f-4a0d-abb1-76a820404b14")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 172.72 123.19 180)
 		(unit 1)
@@ -5272,6 +9385,230 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 81.28 243.84 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aa4a4e95-4ef4-4361-bcc9-1a6e2e7d261a")
+		(property "Reference" "SW44"
+			(at 81.28 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 81.28 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 81.28 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 81.28 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fdf0841a-97d7-4659-ab23-a7fd8f60c166")
+		)
+		(pin "2"
+			(uuid "0a1b98ab-aa0e-4e90-bac5-8f016dece860")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 127 186.69 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab122137-894d-4e8a-a9a1-6b042d5ead41")
+		(property "Reference" "SW28"
+			(at 127 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 127 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 127 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 127 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 127 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "eb5cc4b7-cd5a-47ee-a608-34c045090039")
+		)
+		(pin "2"
+			(uuid "30e9aa79-212e-4838-8744-221f3c77703d")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 177.8 209.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ace0c67d-e9d7-4307-a990-079654b1be79")
+		(property "Reference" "D36"
+			(at 180.34 208.2799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 180.34 210.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 177.8 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 177.8 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 177.8 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 177.8 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 177.8 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0800ecb9-af8b-40f4-bdb0-baa7bd62c033")
+		)
+		(pin "1"
+			(uuid "8f9f8074-6fdb-4a75-89d8-b441564c16e4")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -5638,8 +9975,184 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148")
+		(at 86.36 247.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc6b0491-d1bf-4044-afa0-54fd1cc6acb0")
+		(property "Reference" "D44"
+			(at 88.9 246.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 88.9 248.9199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 86.36 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 86.36 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 86.36 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 86.36 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 86.36 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e8b37851-8317-4d03-ad7d-1e85db90a52b")
+		)
+		(pin "1"
+			(uuid "a8e2e1f0-c112-4075-9cb1-7e73619e048c")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 86.36 190.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be5867ce-c092-4f48-becc-d3bbb97cdf8d")
+		(property "Reference" "D26"
+			(at 88.9 189.2299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 88.9 191.7699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 86.36 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 86.36 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 86.36 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 86.36 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 86.36 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "98daef07-05e8-41b2-a5c3-c702fa6a4cad")
+		)
+		(pin "1"
+			(uuid "7d64a6f7-541f-41cb-beed-28963c3af000")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 196.85 62.23 0)
+		(at 193.04 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5648,7 +10161,7 @@
 		(fields_autoplaced yes)
 		(uuid "bf38c9c3-4464-437b-9857-3b817a1c0506")
 		(property "Reference" "#PWR02"
-			(at 196.85 68.58 0)
+			(at 193.04 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5657,7 +10170,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 196.85 67.31 0)
+			(at 193.04 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5665,7 +10178,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 62.23 0)
+			(at 193.04 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5674,7 +10187,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 62.23 0)
+			(at 193.04 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5683,7 +10196,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 196.85 62.23 0)
+			(at 193.04 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5698,6 +10211,182 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 109.22 190.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c096cfdf-04ec-454b-9ac3-7b60472206c2")
+		(property "Reference" "D27"
+			(at 111.76 189.2299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 111.76 191.7699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 109.22 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 109.22 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 109.22 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 109.22 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d1c8b044-676e-4da5-ba6f-524f5d1fa669")
+		)
+		(pin "1"
+			(uuid "0f99ae41-7bf2-4f9b-9975-54bf844558df")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 177.8 190.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c73e3ab7-a941-40dc-858f-69c466c8a911")
+		(property "Reference" "D30"
+			(at 180.34 189.2299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 180.34 191.7699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 177.8 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 177.8 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 177.8 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 177.8 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 177.8 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7979632f-2f37-42d8-8f6a-9d68e7dd426e")
+		)
+		(pin "1"
+			(uuid "acaef4e5-c215-4b54-950e-82e8eaf8fb4e")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -5792,6 +10481,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 149.86 186.69 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf4be264-2c31-4da4-9d47-95c386f0a2a4")
+		(property "Reference" "SW29"
+			(at 149.86 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 149.86 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 149.86 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 149.86 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "807591c5-1a2f-4903-aa0c-d550b643f503")
+		)
+		(pin "2"
+			(uuid "95e340d1-d3a3-4075-a209-2a03fde812ee")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148")
 		(at 109.22 107.95 90)
 		(unit 1)
@@ -5874,6 +10631,74 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 58.42 243.84 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d2ce962f-ef6c-43fa-84d3-98529e857942")
+		(property "Reference" "SW43"
+			(at 58.42 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 58.42 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 58.42 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 58.42 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "caf0ecc4-bc71-4105-abfb-13e825693f0e")
+		)
+		(pin "2"
+			(uuid "6e2e9c79-e3b6-45f1-89f0-edde56ae118b")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW43")
 					(unit 1)
 				)
 			)
@@ -6235,6 +11060,338 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148")
+		(at 132.08 228.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d73c07eb-61a7-4d32-b733-bd891071d6e7")
+		(property "Reference" "D40"
+			(at 134.62 227.3299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 134.62 229.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 132.08 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 132.08 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 132.08 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 132.08 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 132.08 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cc5c3293-c628-4526-a9d4-6774098a16b7")
+		)
+		(pin "1"
+			(uuid "2466b991-2b7f-4ea8-9783-e4e540b98dff")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 63.5 190.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0f336b4-519c-4dd5-9b9b-c717fc70f08e")
+		(property "Reference" "D25"
+			(at 66.04 189.2299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 66.04 191.7699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 63.5 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 63.5 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 63.5 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 63.5 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 63.5 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b52f8459-3c90-4b27-8b11-97f460bdae56")
+		)
+		(pin "1"
+			(uuid "94e8b786-be3d-4ae7-a380-13755cbba473")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 127 205.74 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5299cd1-1041-436f-8250-7ae9f2208ae1")
+		(property "Reference" "SW34"
+			(at 127 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 127 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 127 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 127 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 127 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6188b64e-ac0a-4073-b3d9-e3774b63d592")
+		)
+		(pin "2"
+			(uuid "690ee946-fc3e-471e-8f67-60a290715279")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 132.08 209.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5bf4b0c-5e4f-4a43-a1be-2a0b5dace265")
+		(property "Reference" "D34"
+			(at 134.62 208.2799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 134.62 210.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 132.08 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 132.08 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 132.08 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 132.08 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 132.08 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c587ce9c-4c3e-406c-8327-590198154212")
+		)
+		(pin "1"
+			(uuid "65d1c4aa-8a73-4d4f-9f7e-99cb11e5a5ad")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 149.86 85.09 180)
 		(unit 1)
@@ -6391,6 +11548,162 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148")
+		(at 177.8 228.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "edace037-edc1-4c11-85d7-bfa62e6298f6")
+		(property "Reference" "D42"
+			(at 180.34 227.3299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 180.34 229.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 177.8 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 177.8 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 177.8 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 177.8 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 177.8 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9492c597-37bc-4cc1-a7c4-7be3afd2931f")
+		)
+		(pin "1"
+			(uuid "e5e38f6e-decc-4631-853f-0c476902412f")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 81.28 224.79 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f1d5b5c6-891e-4aa5-8323-a6b3a583cdd1")
+		(property "Reference" "SW38"
+			(at 81.28 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 81.28 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 81.28 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 81.28 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "640e791f-87f8-4801-8e54-d6de97db2c5c")
+		)
+		(pin "2"
+			(uuid "876b33cf-f6f7-4a10-817a-d4f52070f082")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 58.42 123.19 180)
 		(unit 1)
@@ -6453,6 +11766,162 @@
 			(project "chiral"
 				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
 					(reference "SW19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 154.94 209.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f345a86d-85ba-4deb-9df1-d235e966cc01")
+		(property "Reference" "D35"
+			(at 157.48 208.2799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 157.48 210.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 154.94 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 154.94 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 154.94 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 154.94 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 154.94 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f81268bb-cdd3-4432-94e9-f7834d4a9366")
+		)
+		(pin "1"
+			(uuid "e3e8effe-9a6a-42b1-ade4-793bb06f9f5f")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "D35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 81.28 205.74 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3e18452-f294-4bab-a1c2-03a00bb32098")
+		(property "Reference" "SW32"
+			(at 81.28 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 81.28 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
+			(at 81.28 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 81.28 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f8d3415a-f058-45b4-8aae-bd495bb2b04a")
+		)
+		(pin "2"
+			(uuid "05b8e9b1-eda9-4231-abb6-086df175fe83")
+		)
+		(instances
+			(project "chiral"
+				(path "/a8fe5055-b15e-4afb-8dfc-764d9175cede"
+					(reference "SW32")
 					(unit 1)
 				)
 			)
