@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "a8fe5055-b15e-4afb-8dfc-764d9175cede")
-	(paper "A2")
+	(paper "A3")
 	(title_block
 		(title "Chiral Keyboard")
 	)
@@ -1292,470 +1292,470 @@
 		)
 	)
 	(junction
-		(at 132.08 111.76)
+		(at 157.48 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "00cbca1a-2938-4226-8677-a9a1460b8bf8")
 	)
 	(junction
-		(at 144.78 224.79)
+		(at 170.18 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09256769-f98d-4248-8175-05198f186ae8")
 	)
 	(junction
-		(at 144.78 66.04)
+		(at 170.18 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d0c74cc-5862-4ca9-a396-902e17e40f56")
 	)
 	(junction
-		(at 86.36 73.66)
+		(at 111.76 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "10529f9b-8d23-4d5e-a531-d1b3536cabf2")
 	)
 	(junction
-		(at 154.94 111.76)
+		(at 180.34 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16700635-3313-4335-8f54-710296f3b053")
 	)
 	(junction
-		(at 63.5 73.66)
+		(at 88.9 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a240252-0d39-438d-bea4-3f61ba4e7567")
 	)
 	(junction
-		(at 121.92 205.74)
+		(at 147.32 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1b0da003-8dd7-445e-8f8a-956df9c8752b")
 	)
 	(junction
-		(at 63.5 251.46)
+		(at 88.9 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1bed2352-8ce8-48c8-b9bb-5e69d8e2de0d")
 	)
 	(junction
-		(at 167.64 205.74)
+		(at 193.04 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1cad2b84-31be-458a-88a5-43b319954419")
 	)
 	(junction
-		(at 63.5 213.36)
+		(at 88.9 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "20892d0f-3a44-4e7f-a3bb-6a3a887f72d0")
 	)
 	(junction
-		(at 109.22 130.81)
+		(at 134.62 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2480a6e3-2072-439b-b396-7159f6e2bad8")
 	)
 	(junction
-		(at 109.22 194.31)
+		(at 134.62 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24af4178-a4b7-4da0-a7ff-6535bc6cb0f8")
 	)
 	(junction
-		(at 144.78 186.69)
+		(at 170.18 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "250199e8-1ea7-4045-aae5-4dc5522ef246")
 	)
 	(junction
-		(at 167.64 85.09)
+		(at 193.04 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2717d96b-736b-425f-bec1-2837f9d9bbb2")
 	)
 	(junction
-		(at 167.64 66.04)
+		(at 193.04 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30f1eb13-0ec7-41bc-94f9-24f0183a80ad")
 	)
 	(junction
-		(at 144.78 104.14)
+		(at 170.18 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "339d16cf-850e-49b6-8aaa-10709a58c10a")
 	)
 	(junction
-		(at 86.36 213.36)
+		(at 111.76 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3448ca0a-541a-4c13-bba2-e3cdac891dd1")
 	)
 	(junction
-		(at 154.94 251.46)
+		(at 180.34 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "34e181f7-aafd-4c6a-bf2f-9fd526e35edf")
 	)
 	(junction
-		(at 99.06 205.74)
+		(at 124.46 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "40a6f0f1-503c-406e-80d1-1d1e323536ff")
 	)
 	(junction
-		(at 121.92 85.09)
+		(at 147.32 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "47be0859-40b5-4763-b792-1f183e3449fa")
 	)
 	(junction
-		(at 154.94 92.71)
+		(at 180.34 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4dd4a2d8-a74d-43d1-b774-8a7a45b0af29")
 	)
 	(junction
-		(at 132.08 251.46)
+		(at 157.48 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4eeca836-5861-4220-8c5a-9e996a3cf9a0")
 	)
 	(junction
-		(at 63.5 111.76)
+		(at 88.9 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4fffda01-d49e-42c9-9e78-482637b4d9b1")
 	)
 	(junction
-		(at 132.08 232.41)
+		(at 157.48 227.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "56e62e6e-1add-45f8-abff-c325009f90e6")
 	)
 	(junction
-		(at 109.22 251.46)
+		(at 134.62 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5836c76b-a9fe-4cc1-9158-a4c545335db9")
 	)
 	(junction
-		(at 63.5 194.31)
+		(at 88.9 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a6a4501-7f4e-408c-a925-c9c9ed94af65")
 	)
 	(junction
-		(at 76.2 66.04)
+		(at 101.6 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5dec0e86-d611-4440-9fbd-0446a6273443")
 	)
 	(junction
-		(at 132.08 194.31)
+		(at 157.48 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60bdffdc-508a-4eec-a5ad-d08a7d873336")
 	)
 	(junction
-		(at 86.36 92.71)
+		(at 111.76 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "640c5939-576d-4e62-bf32-5fc300a12d5e")
 	)
 	(junction
-		(at 76.2 104.14)
+		(at 101.6 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "674c75fe-74a0-42f7-b83b-f417610efa27")
 	)
 	(junction
-		(at 154.94 194.31)
+		(at 180.34 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "697d39ce-1d75-4642-acc0-269aa0dbee17")
 	)
 	(junction
-		(at 86.36 194.31)
+		(at 111.76 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6ef43679-d468-4980-8908-04f9514135df")
 	)
 	(junction
-		(at 99.06 104.14)
+		(at 124.46 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "765e9a53-2c20-4424-b764-106be06da831")
 	)
 	(junction
-		(at 99.06 66.04)
+		(at 124.46 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7844d86b-bcc2-4b38-9295-d0d2ccc12260")
 	)
 	(junction
-		(at 63.5 130.81)
+		(at 88.9 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a0aa203-473b-4d09-a53d-d777b406376b")
 	)
 	(junction
-		(at 109.22 232.41)
+		(at 134.62 227.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7c946dfd-395c-4af8-8c1e-15cb81aa9832")
 	)
 	(junction
-		(at 144.78 85.09)
+		(at 170.18 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f389f7a-6064-4015-a6fa-747943833535")
 	)
 	(junction
-		(at 121.92 186.69)
+		(at 147.32 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "814c7d18-aed0-49f4-a62e-e72d9b518f39")
 	)
 	(junction
-		(at 167.64 186.69)
+		(at 193.04 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8308b307-8b10-4283-afae-fcf04d2fcb12")
 	)
 	(junction
-		(at 121.92 66.04)
+		(at 147.32 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "88461613-c805-4d84-95d4-2f313f605b55")
 	)
 	(junction
-		(at 154.94 73.66)
+		(at 180.34 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "89e42e4b-ed1e-4d82-9df4-72d626868023")
 	)
 	(junction
-		(at 109.22 92.71)
+		(at 134.62 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c0d0094-df53-4a10-ade0-d14abc6c66e4")
 	)
 	(junction
-		(at 63.5 232.41)
+		(at 88.9 227.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8fa3184c-9237-4fa3-afdf-1c19017728fc")
 	)
 	(junction
-		(at 167.64 104.14)
+		(at 193.04 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9467d4e9-0cec-45bd-90f4-f8e2d03fff31")
 	)
 	(junction
-		(at 86.36 251.46)
+		(at 111.76 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "95a7dc96-6b47-4e2d-ba30-e4018b6311df")
 	)
 	(junction
-		(at 109.22 213.36)
+		(at 134.62 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e8f51ee-5e55-4087-a796-5b6c2a0f63cc")
 	)
 	(junction
-		(at 132.08 213.36)
+		(at 157.48 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0c756a9-aefd-46d5-8c12-b6e212ed62d3")
 	)
 	(junction
-		(at 86.36 111.76)
+		(at 111.76 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0cf6006-159c-4913-adc7-06c4d8407711")
 	)
 	(junction
-		(at 121.92 104.14)
+		(at 147.32 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3ef43fd-a028-4966-aece-3bb4c6ffb48f")
 	)
 	(junction
-		(at 86.36 130.81)
+		(at 111.76 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a41beb7b-8b0c-4b1b-9de5-4600b7dac65f")
 	)
 	(junction
-		(at 132.08 73.66)
+		(at 157.48 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7cc46b6-6334-4e3a-9857-6360e9e4863e")
 	)
 	(junction
-		(at 144.78 205.74)
+		(at 170.18 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a94a686a-8515-468c-8341-1097e96e96f6")
 	)
 	(junction
-		(at 121.92 224.79)
+		(at 147.32 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0966c3a-6c86-48d0-b9b0-1cbd02ec7748")
 	)
 	(junction
-		(at 132.08 130.81)
+		(at 157.48 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0a4501e-75d3-4c06-a056-2150d702ebc1")
 	)
 	(junction
-		(at 154.94 232.41)
+		(at 180.34 227.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b200b2b8-4b70-4d9a-9d76-c54e68167b81")
 	)
 	(junction
-		(at 154.94 130.81)
+		(at 180.34 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b2100836-a6c4-4bd2-beb6-ac5292eb4ef6")
 	)
 	(junction
-		(at 76.2 186.69)
+		(at 101.6 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b45ace1a-d8c8-401c-bbbc-31b264cb69ed")
 	)
 	(junction
-		(at 76.2 85.09)
+		(at 101.6 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bdde70c0-2944-439a-b5b5-ce9017fd3745")
 	)
 	(junction
-		(at 76.2 224.79)
+		(at 101.6 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1c96ec6-75b7-4b77-ac5e-ff6029ec356a")
 	)
 	(junction
-		(at 109.22 73.66)
+		(at 134.62 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c78e49f2-6bbf-4d85-94c6-8161efcb35e4")
 	)
 	(junction
-		(at 99.06 224.79)
+		(at 124.46 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca4dd9b4-2e97-40d5-b82b-96d8611a05c2")
 	)
 	(junction
-		(at 76.2 205.74)
+		(at 101.6 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d21bfceb-8bfd-4c82-98e9-3e96d51bed25")
 	)
 	(junction
-		(at 86.36 232.41)
+		(at 111.76 227.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d23957d7-ae2f-42a4-9e05-605ae8ef5853")
 	)
 	(junction
-		(at 53.34 186.69)
+		(at 78.74 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d587858b-309b-4da9-9bd1-5d2b3acc363f")
 	)
 	(junction
-		(at 53.34 104.14)
+		(at 78.74 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d60e1b65-d88f-4879-ad42-8b7cd76404a5")
 	)
 	(junction
-		(at 109.22 111.76)
+		(at 134.62 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d884f35f-18d9-42df-8914-6f206827b74b")
 	)
 	(junction
-		(at 63.5 92.71)
+		(at 88.9 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dbff8c0a-f63d-4db9-9fd7-6e6afdd3175e")
 	)
 	(junction
-		(at 248.92 184.15)
+		(at 335.28 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc5fc6a3-e335-4575-820a-6db43b23e2d7")
 	)
 	(junction
-		(at 53.34 66.04)
+		(at 78.74 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ddaeaa81-704f-4886-b356-8e0fffbf3678")
 	)
 	(junction
-		(at 53.34 85.09)
+		(at 78.74 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1a0107d-f09d-4df6-a7ef-57ebf06b9adc")
 	)
 	(junction
-		(at 53.34 224.79)
+		(at 78.74 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e2a9140f-1023-4c60-b99b-258d148a244b")
 	)
 	(junction
-		(at 99.06 186.69)
+		(at 124.46 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eaf8a26b-6ce0-4e30-bca7-6a80b480687a")
 	)
 	(junction
-		(at 154.94 213.36)
+		(at 180.34 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed241bf7-022b-4a78-8be7-dfa7168bebdd")
 	)
 	(junction
-		(at 99.06 85.09)
+		(at 124.46 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5758183-557c-44bd-b125-e150495cace3")
 	)
 	(junction
-		(at 53.34 205.74)
+		(at 78.74 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "faab9130-8db9-4b13-9423-9faa8ee110bb")
 	)
 	(junction
-		(at 167.64 224.79)
+		(at 193.04 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd5cc93e-fb57-4155-9154-3f481d235307")
 	)
 	(junction
-		(at 132.08 92.71)
+		(at 157.48 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ffe2074c-2ef8-438a-ab1f-436857e53f63")
 	)
 	(wire
 		(pts
-			(xy 240.03 182.88) (xy 238.76 182.88)
+			(xy 326.39 182.88) (xy 325.12 182.88)
 		)
 		(stroke
 			(width 0)
@@ -1765,7 +1765,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 48.26) (xy 53.34 66.04)
+			(xy 78.74 43.18) (xy 78.74 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1775,7 +1775,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 66.04) (xy 76.2 85.09)
+			(xy 101.6 60.96) (xy 101.6 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1785,7 +1785,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 193.04) (xy 208.28 193.04)
+			(xy 289.56 193.04) (xy 294.64 193.04)
 		)
 		(stroke
 			(width 0)
@@ -1795,7 +1795,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 85.09) (xy 167.64 104.14)
+			(xy 193.04 80.01) (xy 193.04 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1805,7 +1805,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 73.66) (xy 63.5 73.66)
+			(xy 60.96 68.58) (xy 88.9 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1815,7 +1815,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 205.74) (xy 99.06 224.79)
+			(xy 124.46 200.66) (xy 124.46 219.71)
 		)
 		(stroke
 			(width 0)
@@ -1825,7 +1825,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 59.69) (xy 195.58 49.53)
+			(xy 281.94 59.69) (xy 281.94 49.53)
 		)
 		(stroke
 			(width 0)
@@ -1835,7 +1835,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 111.76) (xy 132.08 111.76)
+			(xy 134.62 106.68) (xy 157.48 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1845,7 +1845,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 182.88) (xy 208.28 182.88)
+			(xy 279.4 182.88) (xy 294.64 182.88)
 		)
 		(stroke
 			(width 0)
@@ -1855,7 +1855,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 232.41) (xy 109.22 232.41)
+			(xy 111.76 227.33) (xy 134.62 227.33)
 		)
 		(stroke
 			(width 0)
@@ -1865,7 +1865,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 182.88) (xy 240.03 184.15)
+			(xy 326.39 182.88) (xy 326.39 184.15)
 		)
 		(stroke
 			(width 0)
@@ -1875,7 +1875,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 205.74) (xy 121.92 224.79)
+			(xy 147.32 200.66) (xy 147.32 219.71)
 		)
 		(stroke
 			(width 0)
@@ -1885,7 +1885,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 213.36) (xy 177.8 213.36)
+			(xy 180.34 208.28) (xy 203.2 208.28)
 		)
 		(stroke
 			(width 0)
@@ -1895,7 +1895,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 251.46) (xy 86.36 251.46)
+			(xy 88.9 246.38) (xy 111.76 246.38)
 		)
 		(stroke
 			(width 0)
@@ -1905,7 +1905,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 224.79) (xy 167.64 243.84)
+			(xy 193.04 219.71) (xy 193.04 238.76)
 		)
 		(stroke
 			(width 0)
@@ -1915,7 +1915,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 213.36) (xy 63.5 213.36)
+			(xy 60.96 208.28) (xy 88.9 208.28)
 		)
 		(stroke
 			(width 0)
@@ -1925,7 +1925,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 168.91) (xy 167.64 186.69)
+			(xy 193.04 163.83) (xy 193.04 181.61)
 		)
 		(stroke
 			(width 0)
@@ -1935,7 +1935,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 205.74) (xy 53.34 224.79)
+			(xy 78.74 200.66) (xy 78.74 219.71)
 		)
 		(stroke
 			(width 0)
@@ -1945,7 +1945,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 168.91) (xy 121.92 186.69)
+			(xy 147.32 163.83) (xy 147.32 181.61)
 		)
 		(stroke
 			(width 0)
@@ -1955,7 +1955,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 88.9) (xy 220.98 93.98)
+			(xy 307.34 88.9) (xy 307.34 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1965,7 +1965,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 213.36) (xy 86.36 213.36)
+			(xy 88.9 208.28) (xy 111.76 208.28)
 		)
 		(stroke
 			(width 0)
@@ -1975,7 +1975,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 190.5) (xy 208.28 190.5)
+			(xy 289.56 190.5) (xy 294.64 190.5)
 		)
 		(stroke
 			(width 0)
@@ -1985,7 +1985,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 209.55) (xy 223.52 214.63)
+			(xy 309.88 209.55) (xy 309.88 214.63)
 		)
 		(stroke
 			(width 0)
@@ -1995,7 +1995,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 186.69) (xy 76.2 205.74)
+			(xy 101.6 181.61) (xy 101.6 200.66)
 		)
 		(stroke
 			(width 0)
@@ -2005,7 +2005,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 251.46) (xy 63.5 251.46)
+			(xy 60.96 246.38) (xy 88.9 246.38)
 		)
 		(stroke
 			(width 0)
@@ -2015,7 +2015,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 104.14) (xy 144.78 123.19)
+			(xy 170.18 99.06) (xy 170.18 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2025,7 +2025,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 66.04) (xy 121.92 85.09)
+			(xy 147.32 60.96) (xy 147.32 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2035,7 +2035,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 92.71) (xy 86.36 92.71)
+			(xy 88.9 87.63) (xy 111.76 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2045,7 +2045,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 224.79) (xy 76.2 243.84)
+			(xy 101.6 219.71) (xy 101.6 238.76)
 		)
 		(stroke
 			(width 0)
@@ -2055,7 +2055,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 180.34) (xy 208.28 180.34)
+			(xy 292.1 180.34) (xy 294.64 180.34)
 		)
 		(stroke
 			(width 0)
@@ -2065,7 +2065,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 111.76) (xy 154.94 111.76)
+			(xy 157.48 106.68) (xy 180.34 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2075,7 +2075,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 104.14) (xy 53.34 123.19)
+			(xy 78.74 99.06) (xy 78.74 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2085,7 +2085,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 66.04) (xy 99.06 85.09)
+			(xy 124.46 60.96) (xy 124.46 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2095,7 +2095,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 130.81) (xy 109.22 130.81)
+			(xy 111.76 125.73) (xy 134.62 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2105,7 +2105,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 251.46) (xy 177.8 251.46)
+			(xy 180.34 246.38) (xy 203.2 246.38)
 		)
 		(stroke
 			(width 0)
@@ -2115,7 +2115,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 130.81) (xy 177.8 130.81)
+			(xy 180.34 125.73) (xy 203.2 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2125,7 +2125,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 62.23) (xy 208.28 62.23)
+			(xy 279.4 62.23) (xy 294.64 62.23)
 		)
 		(stroke
 			(width 0)
@@ -2135,7 +2135,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 130.81) (xy 132.08 130.81)
+			(xy 134.62 125.73) (xy 157.48 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2145,7 +2145,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 66.04) (xy 167.64 85.09)
+			(xy 193.04 60.96) (xy 193.04 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2155,7 +2155,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 232.41) (xy 154.94 232.41)
+			(xy 157.48 227.33) (xy 180.34 227.33)
 		)
 		(stroke
 			(width 0)
@@ -2165,7 +2165,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 186.69) (xy 121.92 205.74)
+			(xy 147.32 181.61) (xy 147.32 200.66)
 		)
 		(stroke
 			(width 0)
@@ -2175,7 +2175,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 104.14) (xy 76.2 123.19)
+			(xy 101.6 99.06) (xy 101.6 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2185,7 +2185,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 74.93) (xy 208.28 74.93)
+			(xy 289.56 74.93) (xy 294.64 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2195,7 +2195,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 130.81) (xy 63.5 130.81)
+			(xy 60.96 125.73) (xy 88.9 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2205,7 +2205,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 232.41) (xy 86.36 232.41)
+			(xy 88.9 227.33) (xy 111.76 227.33)
 		)
 		(stroke
 			(width 0)
@@ -2215,7 +2215,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 77.47) (xy 208.28 77.47)
+			(xy 289.56 77.47) (xy 294.64 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2225,7 +2225,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 224.79) (xy 121.92 243.84)
+			(xy 147.32 219.71) (xy 147.32 238.76)
 		)
 		(stroke
 			(width 0)
@@ -2235,7 +2235,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 111.76) (xy 109.22 111.76)
+			(xy 111.76 106.68) (xy 134.62 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2245,7 +2245,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 73.66) (xy 109.22 73.66)
+			(xy 111.76 68.58) (xy 134.62 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2255,7 +2255,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 251.46) (xy 132.08 251.46)
+			(xy 134.62 246.38) (xy 157.48 246.38)
 		)
 		(stroke
 			(width 0)
@@ -2265,7 +2265,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 92.71) (xy 109.22 92.71)
+			(xy 111.76 87.63) (xy 134.62 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2275,7 +2275,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 213.36) (xy 132.08 213.36)
+			(xy 134.62 208.28) (xy 157.48 208.28)
 		)
 		(stroke
 			(width 0)
@@ -2285,7 +2285,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 205.74) (xy 144.78 224.79)
+			(xy 170.18 200.66) (xy 170.18 219.71)
 		)
 		(stroke
 			(width 0)
@@ -2295,7 +2295,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 85.09) (xy 144.78 104.14)
+			(xy 170.18 80.01) (xy 170.18 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2305,7 +2305,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 92.71) (xy 154.94 92.71)
+			(xy 157.48 87.63) (xy 180.34 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2315,7 +2315,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 168.91) (xy 76.2 186.69)
+			(xy 101.6 163.83) (xy 101.6 181.61)
 		)
 		(stroke
 			(width 0)
@@ -2325,7 +2325,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 69.85) (xy 208.28 69.85)
+			(xy 289.56 69.85) (xy 294.64 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2335,7 +2335,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 232.41) (xy 177.8 232.41)
+			(xy 180.34 227.33) (xy 203.2 227.33)
 		)
 		(stroke
 			(width 0)
@@ -2345,7 +2345,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 48.26) (xy 144.78 66.04)
+			(xy 170.18 43.18) (xy 170.18 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2355,7 +2355,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 111.76) (xy 63.5 111.76)
+			(xy 60.96 106.68) (xy 88.9 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2365,7 +2365,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 170.18) (xy 242.57 189.23)
+			(xy 328.93 170.18) (xy 328.93 189.23)
 		)
 		(stroke
 			(width 0)
@@ -2375,7 +2375,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 59.69) (xy 208.28 59.69)
+			(xy 289.56 59.69) (xy 294.64 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2385,7 +2385,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 62.23) (xy 240.03 63.5)
+			(xy 326.39 62.23) (xy 326.39 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2395,7 +2395,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 80.01) (xy 208.28 80.01)
+			(xy 289.56 80.01) (xy 294.64 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2405,7 +2405,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 130.81) (xy 86.36 130.81)
+			(xy 88.9 125.73) (xy 111.76 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2415,7 +2415,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 251.46) (xy 109.22 251.46)
+			(xy 111.76 246.38) (xy 134.62 246.38)
 		)
 		(stroke
 			(width 0)
@@ -2425,7 +2425,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 205.74) (xy 76.2 224.79)
+			(xy 101.6 200.66) (xy 101.6 219.71)
 		)
 		(stroke
 			(width 0)
@@ -2435,7 +2435,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 186.69) (xy 53.34 205.74)
+			(xy 78.74 181.61) (xy 78.74 200.66)
 		)
 		(stroke
 			(width 0)
@@ -2445,7 +2445,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 232.41) (xy 63.5 232.41)
+			(xy 60.96 227.33) (xy 88.9 227.33)
 		)
 		(stroke
 			(width 0)
@@ -2455,7 +2455,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 66.04) (xy 53.34 85.09)
+			(xy 78.74 60.96) (xy 78.74 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2465,7 +2465,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 224.79) (xy 53.34 243.84)
+			(xy 78.74 219.71) (xy 78.74 238.76)
 		)
 		(stroke
 			(width 0)
@@ -2475,7 +2475,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 198.12) (xy 208.28 198.12)
+			(xy 289.56 198.12) (xy 294.64 198.12)
 		)
 		(stroke
 			(width 0)
@@ -2485,7 +2485,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 232.41) (xy 132.08 232.41)
+			(xy 134.62 227.33) (xy 157.48 227.33)
 		)
 		(stroke
 			(width 0)
@@ -2495,7 +2495,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 85.09) (xy 76.2 104.14)
+			(xy 101.6 80.01) (xy 101.6 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2505,7 +2505,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 73.66) (xy 177.8 73.66)
+			(xy 180.34 68.58) (xy 203.2 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2515,7 +2515,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 194.31) (xy 177.8 194.31)
+			(xy 180.34 189.23) (xy 203.2 189.23)
 		)
 		(stroke
 			(width 0)
@@ -2525,7 +2525,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 104.14) (xy 99.06 123.19)
+			(xy 124.46 99.06) (xy 124.46 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2535,7 +2535,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 104.14) (xy 167.64 123.19)
+			(xy 193.04 99.06) (xy 193.04 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2545,7 +2545,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 49.53) (xy 242.57 68.58)
+			(xy 328.93 49.53) (xy 328.93 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2555,7 +2555,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 130.81) (xy 154.94 130.81)
+			(xy 157.48 125.73) (xy 180.34 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2565,7 +2565,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 251.46) (xy 154.94 251.46)
+			(xy 157.48 246.38) (xy 180.34 246.38)
 		)
 		(stroke
 			(width 0)
@@ -2575,7 +2575,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 194.31) (xy 109.22 194.31)
+			(xy 111.76 189.23) (xy 134.62 189.23)
 		)
 		(stroke
 			(width 0)
@@ -2585,7 +2585,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 67.31) (xy 208.28 67.31)
+			(xy 289.56 67.31) (xy 294.64 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2595,7 +2595,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 88.9) (xy 226.06 93.98)
+			(xy 312.42 88.9) (xy 312.42 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2605,7 +2605,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 224.79) (xy 99.06 243.84)
+			(xy 124.46 219.71) (xy 124.46 238.76)
 		)
 		(stroke
 			(width 0)
@@ -2615,7 +2615,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 85.09) (xy 53.34 104.14)
+			(xy 78.74 80.01) (xy 78.74 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2625,7 +2625,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 168.91) (xy 99.06 186.69)
+			(xy 124.46 163.83) (xy 124.46 181.61)
 		)
 		(stroke
 			(width 0)
@@ -2635,7 +2635,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 209.55) (xy 220.98 214.63)
+			(xy 307.34 209.55) (xy 307.34 214.63)
 		)
 		(stroke
 			(width 0)
@@ -2645,7 +2645,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 73.66) (xy 154.94 73.66)
+			(xy 157.48 68.58) (xy 180.34 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2655,7 +2655,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 85.09) (xy 99.06 104.14)
+			(xy 124.46 80.01) (xy 124.46 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2665,7 +2665,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 186.69) (xy 99.06 205.74)
+			(xy 124.46 181.61) (xy 124.46 200.66)
 		)
 		(stroke
 			(width 0)
@@ -2675,7 +2675,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 205.74) (xy 167.64 224.79)
+			(xy 193.04 200.66) (xy 193.04 219.71)
 		)
 		(stroke
 			(width 0)
@@ -2685,7 +2685,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 88.9) (xy 223.52 93.98)
+			(xy 309.88 88.9) (xy 309.88 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2695,7 +2695,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 85.09) (xy 121.92 104.14)
+			(xy 147.32 80.01) (xy 147.32 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2705,7 +2705,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 88.9) (xy 218.44 93.98)
+			(xy 304.8 88.9) (xy 304.8 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2715,7 +2715,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 224.79) (xy 144.78 243.84)
+			(xy 170.18 219.71) (xy 170.18 238.76)
 		)
 		(stroke
 			(width 0)
@@ -2725,7 +2725,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 194.31) (xy 154.94 194.31)
+			(xy 157.48 189.23) (xy 180.34 189.23)
 		)
 		(stroke
 			(width 0)
@@ -2735,7 +2735,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 92.71) (xy 132.08 92.71)
+			(xy 134.62 87.63) (xy 157.48 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2745,7 +2745,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 176.53) (xy 245.11 176.53)
+			(xy 335.28 176.53) (xy 331.47 176.53)
 		)
 		(stroke
 			(width 0)
@@ -2755,7 +2755,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 213.36) (xy 154.94 213.36)
+			(xy 157.48 208.28) (xy 180.34 208.28)
 		)
 		(stroke
 			(width 0)
@@ -2765,7 +2765,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 111.76) (xy 177.8 111.76)
+			(xy 180.34 106.68) (xy 203.2 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2775,7 +2775,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 187.96) (xy 208.28 187.96)
+			(xy 289.56 187.96) (xy 294.64 187.96)
 		)
 		(stroke
 			(width 0)
@@ -2785,7 +2785,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 186.69) (xy 144.78 205.74)
+			(xy 170.18 181.61) (xy 170.18 200.66)
 		)
 		(stroke
 			(width 0)
@@ -2795,7 +2795,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 194.31) (xy 63.5 194.31)
+			(xy 60.96 189.23) (xy 88.9 189.23)
 		)
 		(stroke
 			(width 0)
@@ -2805,7 +2805,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 73.66) (xy 132.08 73.66)
+			(xy 134.62 68.58) (xy 157.48 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2815,7 +2815,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 48.26) (xy 167.64 66.04)
+			(xy 193.04 43.18) (xy 193.04 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2825,7 +2825,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 186.69) (xy 167.64 205.74)
+			(xy 193.04 181.61) (xy 193.04 200.66)
 		)
 		(stroke
 			(width 0)
@@ -2835,7 +2835,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 209.55) (xy 218.44 214.63)
+			(xy 304.8 209.55) (xy 304.8 214.63)
 		)
 		(stroke
 			(width 0)
@@ -2845,7 +2845,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 92.71) (xy 63.5 92.71)
+			(xy 60.96 87.63) (xy 88.9 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2855,7 +2855,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 200.66) (xy 208.28 200.66)
+			(xy 289.56 200.66) (xy 294.64 200.66)
 		)
 		(stroke
 			(width 0)
@@ -2865,7 +2865,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 48.26) (xy 76.2 66.04)
+			(xy 101.6 43.18) (xy 101.6 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2875,7 +2875,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 55.88) (xy 245.11 55.88)
+			(xy 335.28 55.88) (xy 331.47 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2885,7 +2885,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 68.58) (xy 248.92 68.58)
+			(xy 328.93 68.58) (xy 335.28 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2895,7 +2895,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 63.5) (xy 248.92 63.5)
+			(xy 326.39 63.5) (xy 335.28 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2905,7 +2905,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 73.66) (xy 86.36 73.66)
+			(xy 88.9 68.58) (xy 111.76 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2915,7 +2915,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 184.15) (xy 248.92 184.15)
+			(xy 326.39 184.15) (xy 335.28 184.15)
 		)
 		(stroke
 			(width 0)
@@ -2925,7 +2925,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 184.15) (xy 248.92 184.15)
+			(xy 336.55 184.15) (xy 335.28 184.15)
 		)
 		(stroke
 			(width 0)
@@ -2935,7 +2935,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 92.71) (xy 177.8 92.71)
+			(xy 180.34 87.63) (xy 203.2 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2945,7 +2945,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 209.55) (xy 226.06 214.63)
+			(xy 312.42 209.55) (xy 312.42 214.63)
 		)
 		(stroke
 			(width 0)
@@ -2955,7 +2955,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 104.14) (xy 121.92 123.19)
+			(xy 147.32 99.06) (xy 147.32 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2965,7 +2965,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 66.04) (xy 144.78 85.09)
+			(xy 170.18 60.96) (xy 170.18 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2975,7 +2975,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 48.26) (xy 99.06 66.04)
+			(xy 124.46 43.18) (xy 124.46 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2985,7 +2985,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 194.31) (xy 132.08 194.31)
+			(xy 134.62 189.23) (xy 157.48 189.23)
 		)
 		(stroke
 			(width 0)
@@ -2995,7 +2995,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 62.23) (xy 238.76 62.23)
+			(xy 326.39 62.23) (xy 325.12 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3005,7 +3005,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 168.91) (xy 144.78 186.69)
+			(xy 170.18 163.83) (xy 170.18 181.61)
 		)
 		(stroke
 			(width 0)
@@ -3015,7 +3015,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 189.23) (xy 248.92 189.23)
+			(xy 328.93 189.23) (xy 335.28 189.23)
 		)
 		(stroke
 			(width 0)
@@ -3025,7 +3025,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 180.34) (xy 205.74 170.18)
+			(xy 292.1 180.34) (xy 292.1 170.18)
 		)
 		(stroke
 			(width 0)
@@ -3035,7 +3035,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 111.76) (xy 86.36 111.76)
+			(xy 88.9 106.68) (xy 111.76 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3045,7 +3045,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 194.31) (xy 86.36 194.31)
+			(xy 88.9 189.23) (xy 111.76 189.23)
 		)
 		(stroke
 			(width 0)
@@ -3055,7 +3055,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 181.61) (xy 248.92 176.53)
+			(xy 335.28 181.61) (xy 335.28 176.53)
 		)
 		(stroke
 			(width 0)
@@ -3065,7 +3065,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 60.96) (xy 248.92 55.88)
+			(xy 335.28 60.96) (xy 335.28 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3075,7 +3075,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 168.91) (xy 53.34 186.69)
+			(xy 78.74 163.83) (xy 78.74 181.61)
 		)
 		(stroke
 			(width 0)
@@ -3085,7 +3085,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 170.18) (xy 242.57 170.18)
+			(xy 292.1 170.18) (xy 328.93 170.18)
 		)
 		(stroke
 			(width 0)
@@ -3095,7 +3095,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 49.53) (xy 242.57 49.53)
+			(xy 281.94 49.53) (xy 328.93 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3105,7 +3105,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 72.39) (xy 208.28 72.39)
+			(xy 289.56 72.39) (xy 294.64 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3115,7 +3115,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 195.58) (xy 208.28 195.58)
+			(xy 289.56 195.58) (xy 294.64 195.58)
 		)
 		(stroke
 			(width 0)
@@ -3125,7 +3125,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 48.26) (xy 121.92 66.04)
+			(xy 147.32 43.18) (xy 147.32 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3135,7 +3135,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 213.36) (xy 109.22 213.36)
+			(xy 111.76 208.28) (xy 134.62 208.28)
 		)
 		(stroke
 			(width 0)
@@ -3145,7 +3145,7 @@
 	)
 	(global_label "R2.r"
 		(shape input)
-		(at 35.56 232.41 180)
+		(at 60.96 227.33 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3155,7 +3155,7 @@
 		)
 		(uuid "0213a805-7d68-43c4-aacf-9abbecd17b7a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.0757 232.41 0)
+			(at 55.4757 227.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3167,7 +3167,7 @@
 	)
 	(global_label "C1.r"
 		(shape input)
-		(at 167.64 168.91 90)
+		(at 193.04 163.83 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3177,7 +3177,7 @@
 		)
 		(uuid "0af0ab44-9f7b-45b4-8e61-5e264fbb9e06")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.64 163.4257 90)
+			(at 193.04 158.3457 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3189,7 +3189,7 @@
 	)
 	(global_label "R4.l"
 		(shape input)
-		(at 226.06 93.98 270)
+		(at 312.42 93.98 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3199,7 +3199,7 @@
 		)
 		(uuid "23dfb06a-aa4f-4a44-9ac2-b0fe20730c36")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 226.06 99.3675 90)
+			(at 312.42 99.3675 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3211,7 +3211,7 @@
 	)
 	(global_label "R3.r"
 		(shape input)
-		(at 223.52 214.63 270)
+		(at 309.88 214.63 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3221,7 +3221,7 @@
 		)
 		(uuid "260012a9-48a5-4f60-98f4-8458ce3f60bc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.52 220.1143 90)
+			(at 309.88 220.1143 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3233,7 +3233,7 @@
 	)
 	(global_label "C2.l"
 		(shape input)
-		(at 203.2 69.85 180)
+		(at 289.56 69.85 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3243,7 +3243,7 @@
 		)
 		(uuid "27b8cadc-a9b6-4712-8fbb-290dca928202")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.8125 69.85 0)
+			(at 284.1725 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3255,7 +3255,7 @@
 	)
 	(global_label "C4.l"
 		(shape input)
-		(at 203.2 74.93 180)
+		(at 289.56 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3265,7 +3265,7 @@
 		)
 		(uuid "2a4dc109-9bea-4d7a-99ba-0c8a9a1ff8a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.8125 74.93 0)
+			(at 284.1725 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3277,7 +3277,7 @@
 	)
 	(global_label "R2.l"
 		(shape input)
-		(at 35.56 92.71 180)
+		(at 60.96 87.63 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3287,7 +3287,7 @@
 		)
 		(uuid "2edf184e-ff5b-4c5d-93ac-af2cb54c0f2f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.1725 92.71 0)
+			(at 55.5725 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3299,7 +3299,7 @@
 	)
 	(global_label "C5.r"
 		(shape input)
-		(at 203.2 198.12 180)
+		(at 289.56 198.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3309,7 +3309,7 @@
 		)
 		(uuid "31a7d2f5-ef8b-4a4b-95bf-3072b327d69f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.7157 198.12 0)
+			(at 284.0757 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3321,7 +3321,7 @@
 	)
 	(global_label "C6.r"
 		(shape input)
-		(at 53.34 168.91 90)
+		(at 78.74 163.83 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3331,7 +3331,7 @@
 		)
 		(uuid "3770c16b-5a95-43d9-a66c-caa95342f9bb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 53.34 163.4257 90)
+			(at 78.74 158.3457 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3343,7 +3343,7 @@
 	)
 	(global_label "C4.r"
 		(shape input)
-		(at 203.2 195.58 180)
+		(at 289.56 195.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3353,7 +3353,7 @@
 		)
 		(uuid "3ad9e659-d315-477d-be2e-ef4b48f668fa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.7157 195.58 0)
+			(at 284.0757 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3365,7 +3365,7 @@
 	)
 	(global_label "C4.l"
 		(shape input)
-		(at 121.92 48.26 90)
+		(at 147.32 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3375,7 +3375,7 @@
 		)
 		(uuid "3f685469-26a0-4dd2-9ef0-97e795480ce2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.92 42.8725 90)
+			(at 147.32 37.7925 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3387,7 +3387,7 @@
 	)
 	(global_label "C3.l"
 		(shape input)
-		(at 203.2 72.39 180)
+		(at 289.56 72.39 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3397,7 +3397,7 @@
 		)
 		(uuid "46fbf9e0-f918-4ba7-ba66-3caf703ce8c1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.8125 72.39 0)
+			(at 284.1725 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3409,7 +3409,7 @@
 	)
 	(global_label "R3.r"
 		(shape input)
-		(at 35.56 213.36 180)
+		(at 60.96 208.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3419,7 +3419,7 @@
 		)
 		(uuid "4ff3f2ef-eac8-4683-84ed-9eb3c3070cea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.0757 213.36 0)
+			(at 55.4757 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3431,7 +3431,7 @@
 	)
 	(global_label "C3.r"
 		(shape input)
-		(at 203.2 193.04 180)
+		(at 289.56 193.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3441,7 +3441,7 @@
 		)
 		(uuid "58d55a2c-3b35-4170-b5a9-656a02e38d84")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.7157 193.04 0)
+			(at 284.0757 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3453,7 +3453,7 @@
 	)
 	(global_label "R2.r"
 		(shape input)
-		(at 220.98 214.63 270)
+		(at 307.34 214.63 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3463,7 +3463,7 @@
 		)
 		(uuid "5dafbc87-f5f7-4732-ae5d-90373ec37484")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.98 220.1143 90)
+			(at 307.34 220.1143 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3475,7 +3475,7 @@
 	)
 	(global_label "C2.r"
 		(shape input)
-		(at 203.2 190.5 180)
+		(at 289.56 190.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3485,7 +3485,7 @@
 		)
 		(uuid "683dec9f-4c9c-4b72-b474-3977bfa83793")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.7157 190.5 0)
+			(at 284.0757 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3497,7 +3497,7 @@
 	)
 	(global_label "R4.r"
 		(shape input)
-		(at 35.56 194.31 180)
+		(at 60.96 189.23 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3507,7 +3507,7 @@
 		)
 		(uuid "69c49b49-1f64-4b9e-a2b2-fc19d10c95c4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.0757 194.31 0)
+			(at 55.4757 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3519,7 +3519,7 @@
 	)
 	(global_label "C4.r"
 		(shape input)
-		(at 99.06 168.91 90)
+		(at 124.46 163.83 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3529,7 +3529,7 @@
 		)
 		(uuid "6ae2c343-596d-4381-b7de-562f9eea10b8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 99.06 163.4257 90)
+			(at 124.46 158.3457 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3541,7 +3541,7 @@
 	)
 	(global_label "R4.r"
 		(shape input)
-		(at 226.06 214.63 270)
+		(at 312.42 214.63 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3551,7 +3551,7 @@
 		)
 		(uuid "71605181-003b-4f41-bfa8-c23e75df420a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 226.06 220.1143 90)
+			(at 312.42 220.1143 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3563,7 +3563,7 @@
 	)
 	(global_label "R1.r"
 		(shape input)
-		(at 35.56 251.46 180)
+		(at 60.96 246.38 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3573,7 +3573,7 @@
 		)
 		(uuid "76399222-5651-4dc4-b509-8de2d12d3419")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.0757 251.46 0)
+			(at 55.4757 246.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3585,7 +3585,7 @@
 	)
 	(global_label "R3.l"
 		(shape input)
-		(at 35.56 111.76 180)
+		(at 60.96 106.68 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3595,7 +3595,7 @@
 		)
 		(uuid "7b81ca45-a4dd-414a-baf6-ce9f52944e0e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.1725 111.76 0)
+			(at 55.5725 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3607,7 +3607,7 @@
 	)
 	(global_label "R1.l"
 		(shape input)
-		(at 35.56 73.66 180)
+		(at 60.96 68.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3617,7 +3617,7 @@
 		)
 		(uuid "7fa06d26-faeb-44a8-ac06-4e34bb553738")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.1725 73.66 0)
+			(at 55.5725 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3629,7 +3629,7 @@
 	)
 	(global_label "R3.l"
 		(shape input)
-		(at 223.52 93.98 270)
+		(at 309.88 93.98 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3639,7 +3639,7 @@
 		)
 		(uuid "81b1684e-2c89-460e-82d4-f52f1f9d2757")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.52 99.3675 90)
+			(at 309.88 99.3675 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3651,7 +3651,7 @@
 	)
 	(global_label "C6.r"
 		(shape input)
-		(at 203.2 200.66 180)
+		(at 289.56 200.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3661,7 +3661,7 @@
 		)
 		(uuid "8852d0b9-1e61-4d8d-aa14-1179b3ad6d2e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.7157 200.66 0)
+			(at 284.0757 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3673,7 +3673,7 @@
 	)
 	(global_label "C6.l"
 		(shape input)
-		(at 203.2 80.01 180)
+		(at 289.56 80.01 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3683,7 +3683,7 @@
 		)
 		(uuid "8e9b0a10-51d9-4fa0-96cb-01af1d04b337")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.8125 80.01 0)
+			(at 284.1725 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3695,7 +3695,7 @@
 	)
 	(global_label "C3.l"
 		(shape input)
-		(at 99.06 48.26 90)
+		(at 124.46 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3705,7 +3705,7 @@
 		)
 		(uuid "9f90711c-44b6-42f8-a349-d2ffc1fe28d5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 99.06 42.8725 90)
+			(at 124.46 37.7925 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3717,7 +3717,7 @@
 	)
 	(global_label "C1.l"
 		(shape input)
-		(at 53.34 48.26 90)
+		(at 78.74 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3727,7 +3727,7 @@
 		)
 		(uuid "a199e0e3-e5bc-4e59-99c1-4086f93b28de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 53.34 42.8725 90)
+			(at 78.74 37.7925 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3739,7 +3739,7 @@
 	)
 	(global_label "C5.r"
 		(shape input)
-		(at 76.2 168.91 90)
+		(at 101.6 163.83 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3749,7 +3749,7 @@
 		)
 		(uuid "acd83a6b-b6ce-478d-98c2-b5ac2ef284a6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 163.4257 90)
+			(at 101.6 158.3457 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3761,7 +3761,7 @@
 	)
 	(global_label "R2.l"
 		(shape input)
-		(at 220.98 93.98 270)
+		(at 307.34 93.98 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3771,7 +3771,7 @@
 		)
 		(uuid "ba7b7a5e-6a4a-4312-a15f-c1f69ac0683a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.98 99.3675 90)
+			(at 307.34 99.3675 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3783,7 +3783,7 @@
 	)
 	(global_label "C1.l"
 		(shape input)
-		(at 203.2 67.31 180)
+		(at 289.56 67.31 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3793,7 +3793,7 @@
 		)
 		(uuid "bbf6f86f-6e1c-4ac2-bd01-7434ab49b0d6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.8125 67.31 0)
+			(at 284.1725 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3805,7 +3805,7 @@
 	)
 	(global_label "C1.r"
 		(shape input)
-		(at 203.2 187.96 180)
+		(at 289.56 187.96 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3815,7 +3815,7 @@
 		)
 		(uuid "c769ebac-3523-4e38-88b5-6c3124f11170")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.7157 187.96 0)
+			(at 284.0757 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3827,7 +3827,7 @@
 	)
 	(global_label "C2.r"
 		(shape input)
-		(at 144.78 168.91 90)
+		(at 170.18 163.83 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3837,7 +3837,7 @@
 		)
 		(uuid "d4678fb6-6ca5-4b4c-bf14-6e7d4bcf7248")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.78 163.4257 90)
+			(at 170.18 158.3457 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3849,7 +3849,7 @@
 	)
 	(global_label "R4.l"
 		(shape input)
-		(at 35.56 130.81 180)
+		(at 60.96 125.73 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3859,7 +3859,7 @@
 		)
 		(uuid "d7bc8af3-7c13-4b1c-9dc3-0abd95e59a6a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.1725 130.81 0)
+			(at 55.5725 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3871,7 +3871,7 @@
 	)
 	(global_label "C5.l"
 		(shape input)
-		(at 144.78 48.26 90)
+		(at 170.18 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3881,7 +3881,7 @@
 		)
 		(uuid "e1fb14c7-e66f-4208-b698-df0e77b15465")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.78 42.8725 90)
+			(at 170.18 37.7925 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3893,7 +3893,7 @@
 	)
 	(global_label "C6.l"
 		(shape input)
-		(at 167.64 48.26 90)
+		(at 193.04 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3903,7 +3903,7 @@
 		)
 		(uuid "e51d2a4a-2c61-4a0f-82c2-e28102e1a230")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.64 42.8725 90)
+			(at 193.04 37.7925 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3915,7 +3915,7 @@
 	)
 	(global_label "C2.l"
 		(shape input)
-		(at 76.2 48.26 90)
+		(at 101.6 43.18 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3925,7 +3925,7 @@
 		)
 		(uuid "e62e147d-8472-4fe0-bd15-78a13a22ac60")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 42.8725 90)
+			(at 101.6 37.7925 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3937,7 +3937,7 @@
 	)
 	(global_label "C5.l"
 		(shape input)
-		(at 203.2 77.47 180)
+		(at 289.56 77.47 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3947,7 +3947,7 @@
 		)
 		(uuid "ee54aeba-6053-4344-ad70-6b19f2c7a1e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.8125 77.47 0)
+			(at 284.1725 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3959,7 +3959,7 @@
 	)
 	(global_label "R1.l"
 		(shape input)
-		(at 218.44 93.98 270)
+		(at 304.8 93.98 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3969,7 +3969,7 @@
 		)
 		(uuid "f2fa10dc-8cfb-4ed8-bb20-34f4ecae822c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 99.3675 90)
+			(at 304.8 99.3675 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3981,7 +3981,7 @@
 	)
 	(global_label "R1.r"
 		(shape input)
-		(at 218.44 214.63 270)
+		(at 304.8 214.63 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3991,7 +3991,7 @@
 		)
 		(uuid "fa3f7cd4-336f-44cd-9839-76e7b0f89b5f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 220.1143 90)
+			(at 304.8 220.1143 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4003,7 +4003,7 @@
 	)
 	(global_label "C3.r"
 		(shape input)
-		(at 121.92 168.91 90)
+		(at 147.32 163.83 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4013,7 +4013,7 @@
 		)
 		(uuid "fb2eebb2-3970-4960-a3a7-d57705f5df02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.92 163.4257 90)
+			(at 147.32 158.3457 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4025,7 +4025,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 154.94 247.65 90)
+		(at 180.34 242.57 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4034,7 +4034,7 @@
 		(fields_autoplaced yes)
 		(uuid "04128f1e-9cf0-4dac-ba16-5bb03e48f164")
 		(property "Reference" "D47"
-			(at 157.48 246.3799 90)
+			(at 182.88 241.2999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4043,7 +4043,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 157.48 248.9199 90)
+			(at 182.88 243.8399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4052,7 +4052,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 154.94 247.65 0)
+			(at 180.34 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4061,7 +4061,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 154.94 247.65 0)
+			(at 180.34 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4070,7 +4070,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 154.94 247.65 0)
+			(at 180.34 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4079,7 +4079,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 154.94 247.65 0)
+			(at 180.34 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4088,7 +4088,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 154.94 247.65 0)
+			(at 180.34 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4113,7 +4113,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 63.5 107.95 90)
+		(at 88.9 102.87 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4122,7 +4122,7 @@
 		(fields_autoplaced yes)
 		(uuid "069807f9-e342-4d51-92c6-60472e666f3d")
 		(property "Reference" "D13"
-			(at 66.04 106.6799 90)
+			(at 91.44 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4131,7 +4131,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 66.04 109.2199 90)
+			(at 91.44 104.1399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4140,7 +4140,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 63.5 107.95 0)
+			(at 88.9 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4149,7 +4149,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 63.5 107.95 0)
+			(at 88.9 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4158,7 +4158,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 63.5 107.95 0)
+			(at 88.9 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4167,7 +4167,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 63.5 107.95 0)
+			(at 88.9 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4176,7 +4176,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 107.95 0)
+			(at 88.9 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4201,7 +4201,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 63.5 247.65 90)
+		(at 88.9 242.57 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4210,7 +4210,7 @@
 		(fields_autoplaced yes)
 		(uuid "074598a6-692b-4bd1-a687-df43b54e32b6")
 		(property "Reference" "D43"
-			(at 66.04 246.3799 90)
+			(at 91.44 241.2999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4219,7 +4219,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 66.04 248.9199 90)
+			(at 91.44 243.8399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4228,7 +4228,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 63.5 247.65 0)
+			(at 88.9 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4237,7 +4237,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 63.5 247.65 0)
+			(at 88.9 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4246,7 +4246,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 63.5 247.65 0)
+			(at 88.9 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4255,7 +4255,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 63.5 247.65 0)
+			(at 88.9 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4264,7 +4264,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 247.65 0)
+			(at 88.9 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4289,7 +4289,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 104.14 205.74 180)
+		(at 129.54 200.66 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4298,7 +4298,7 @@
 		(fields_autoplaced yes)
 		(uuid "07bf8b37-b5ec-4a48-84de-4dbbb1772cfb")
 		(property "Reference" "SW33"
-			(at 104.14 200.66 0)
+			(at 129.54 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4306,7 +4306,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 104.14 203.2 0)
+			(at 129.54 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4314,7 +4314,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 104.14 210.82 0)
+			(at 129.54 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4323,7 +4323,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 104.14 210.82 0)
+			(at 129.54 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4332,7 +4332,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 205.74 0)
+			(at 129.54 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4357,7 +4357,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 172.72 243.84 180)
+		(at 198.12 238.76 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4366,7 +4366,7 @@
 		(fields_autoplaced yes)
 		(uuid "09c023bd-1418-4234-a651-2991fd5db25e")
 		(property "Reference" "SW48"
-			(at 172.72 238.76 0)
+			(at 198.12 233.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4374,7 +4374,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 172.72 241.3 0)
+			(at 198.12 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4382,7 +4382,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 172.72 248.92 0)
+			(at 198.12 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4391,7 +4391,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 248.92 0)
+			(at 198.12 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4400,7 +4400,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 172.72 243.84 0)
+			(at 198.12 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4425,7 +4425,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 85.09 180)
+		(at 106.68 80.01 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4434,7 +4434,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a0a1c79-0bad-431b-8f0d-e243ba51e37a")
 		(property "Reference" "SW8"
-			(at 81.28 80.01 0)
+			(at 106.68 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4442,7 +4442,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 81.28 82.55 0)
+			(at 106.68 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4450,7 +4450,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 81.28 90.17 0)
+			(at 106.68 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4459,7 +4459,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 90.17 0)
+			(at 106.68 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4468,7 +4468,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 85.09 0)
+			(at 106.68 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4493,7 +4493,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 149.86 66.04 180)
+		(at 175.26 60.96 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4502,7 +4502,7 @@
 		(fields_autoplaced yes)
 		(uuid "0f48eba2-e7ca-46ba-bd15-4ad468e80678")
 		(property "Reference" "SW5"
-			(at 149.86 60.96 0)
+			(at 175.26 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4510,7 +4510,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 149.86 63.5 0)
+			(at 175.26 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4518,7 +4518,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 149.86 71.12 0)
+			(at 175.26 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4527,7 +4527,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 71.12 0)
+			(at 175.26 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4536,7 +4536,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 149.86 66.04 0)
+			(at 175.26 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4561,7 +4561,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 127 243.84 180)
+		(at 152.4 238.76 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4570,7 +4570,7 @@
 		(fields_autoplaced yes)
 		(uuid "10da31c7-a9a2-4ee0-a0ad-5a43a817381b")
 		(property "Reference" "SW46"
-			(at 127 238.76 0)
+			(at 152.4 233.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4578,7 +4578,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 127 241.3 0)
+			(at 152.4 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4586,7 +4586,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 127 248.92 0)
+			(at 152.4 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4595,7 +4595,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 248.92 0)
+			(at 152.4 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4604,7 +4604,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 127 243.84 0)
+			(at 152.4 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4629,7 +4629,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 132.08 69.85 90)
+		(at 157.48 64.77 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4638,7 +4638,7 @@
 		(fields_autoplaced yes)
 		(uuid "12ad548a-b0a2-49f6-8780-a3333d82018b")
 		(property "Reference" "D4"
-			(at 134.62 68.5799 90)
+			(at 160.02 63.4999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4647,7 +4647,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 134.62 71.1199 90)
+			(at 160.02 66.0399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4656,7 +4656,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 132.08 69.85 0)
+			(at 157.48 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4665,7 +4665,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 132.08 69.85 0)
+			(at 157.48 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4674,7 +4674,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 132.08 69.85 0)
+			(at 157.48 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4683,7 +4683,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 132.08 69.85 0)
+			(at 157.48 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4692,7 +4692,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 132.08 69.85 0)
+			(at 157.48 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4717,7 +4717,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 104.14 85.09 180)
+		(at 129.54 80.01 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4726,7 +4726,7 @@
 		(fields_autoplaced yes)
 		(uuid "19b9282e-4ba1-4ba2-8c85-d0af93d18e53")
 		(property "Reference" "SW9"
-			(at 104.14 80.01 0)
+			(at 129.54 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4734,7 +4734,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 104.14 82.55 0)
+			(at 129.54 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4742,7 +4742,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 104.14 90.17 0)
+			(at 129.54 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4751,7 +4751,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 104.14 90.17 0)
+			(at 129.54 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4760,7 +4760,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 85.09 0)
+			(at 129.54 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4785,7 +4785,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 177.8 247.65 90)
+		(at 203.2 242.57 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4794,7 +4794,7 @@
 		(fields_autoplaced yes)
 		(uuid "1cba4991-d6a4-4685-b828-30d12eea062a")
 		(property "Reference" "D48"
-			(at 180.34 246.3799 90)
+			(at 205.74 241.2999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4803,7 +4803,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 180.34 248.9199 90)
+			(at 205.74 243.8399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4812,7 +4812,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 177.8 247.65 0)
+			(at 203.2 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4821,7 +4821,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 177.8 247.65 0)
+			(at 203.2 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4830,7 +4830,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 177.8 247.65 0)
+			(at 203.2 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4839,7 +4839,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 177.8 247.65 0)
+			(at 203.2 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4848,7 +4848,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 247.65 0)
+			(at 203.2 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4873,7 +4873,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 182.88 0)
+		(at 279.4 182.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4882,7 +4882,7 @@
 		(fields_autoplaced yes)
 		(uuid "1f9495f9-6001-40ba-9422-c8069719a0b0")
 		(property "Reference" "#PWR03"
-			(at 193.04 189.23 0)
+			(at 279.4 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4891,7 +4891,7 @@
 			)
 		)
 		(property "Value" "GND1"
-			(at 195.58 184.1499 0)
+			(at 281.94 184.1499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4900,7 +4900,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 182.88 0)
+			(at 279.4 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4909,7 +4909,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 182.88 0)
+			(at 279.4 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4918,7 +4918,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 182.88 0)
+			(at 279.4 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4940,7 +4940,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 177.8 69.85 90)
+		(at 203.2 64.77 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4949,7 +4949,7 @@
 		(fields_autoplaced yes)
 		(uuid "21123e07-ac92-4384-978b-b7838e30d92b")
 		(property "Reference" "D6"
-			(at 180.34 68.5799 90)
+			(at 205.74 63.4999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4958,7 +4958,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 180.34 71.1199 90)
+			(at 205.74 66.0399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4967,7 +4967,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 177.8 69.85 0)
+			(at 203.2 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4976,7 +4976,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 177.8 69.85 0)
+			(at 203.2 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4985,7 +4985,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 177.8 69.85 0)
+			(at 203.2 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4994,7 +4994,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 177.8 69.85 0)
+			(at 203.2 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5003,7 +5003,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 69.85 0)
+			(at 203.2 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5028,7 +5028,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 245.11 55.88 0)
+		(at 331.47 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5037,7 +5037,7 @@
 		(fields_autoplaced yes)
 		(uuid "219dcaf1-6e53-4574-b291-fa54d9c86246")
 		(property "Reference" "#PWR01"
-			(at 245.11 62.23 0)
+			(at 331.47 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5046,7 +5046,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 245.11 60.96 0)
+			(at 331.47 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5054,7 +5054,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 245.11 55.88 0)
+			(at 331.47 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5063,7 +5063,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 55.88 0)
+			(at 331.47 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5072,7 +5072,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 245.11 55.88 0)
+			(at 331.47 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5094,7 +5094,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:AudioJack4")
-		(at 254 186.69 180)
+		(at 340.36 186.69 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5103,7 +5103,7 @@
 		(fields_autoplaced yes)
 		(uuid "227e7990-1b35-475d-bae0-e718cdd880ad")
 		(property "Reference" "J2"
-			(at 262.89 183.5149 0)
+			(at 349.25 183.5149 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5112,7 +5112,7 @@
 			)
 		)
 		(property "Value" "TRRS"
-			(at 262.89 186.0549 0)
+			(at 349.25 186.0549 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5121,7 +5121,7 @@
 			)
 		)
 		(property "Footprint" "TRRS-4-pin:TRRS-4-pin"
-			(at 254 186.69 0)
+			(at 340.36 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5130,7 +5130,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 254 186.69 0)
+			(at 340.36 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5139,7 +5139,7 @@
 			)
 		)
 		(property "Description" "Audio Jack, 4 Poles (TRRS)"
-			(at 254 186.69 0)
+			(at 340.36 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5170,7 +5170,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 154.94 107.95 90)
+		(at 180.34 102.87 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5179,7 +5179,7 @@
 		(fields_autoplaced yes)
 		(uuid "24e1b6a4-3771-446b-9966-455d357a69fe")
 		(property "Reference" "D17"
-			(at 157.48 106.6799 90)
+			(at 182.88 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5188,7 +5188,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 157.48 109.2199 90)
+			(at 182.88 104.1399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5197,7 +5197,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 154.94 107.95 0)
+			(at 180.34 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5206,7 +5206,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 154.94 107.95 0)
+			(at 180.34 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5215,7 +5215,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 154.94 107.95 0)
+			(at 180.34 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5224,7 +5224,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 154.94 107.95 0)
+			(at 180.34 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5233,7 +5233,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 154.94 107.95 0)
+			(at 180.34 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5258,7 +5258,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 154.94 69.85 90)
+		(at 180.34 64.77 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5267,7 +5267,7 @@
 		(fields_autoplaced yes)
 		(uuid "269c5e11-38a5-461e-9fb0-e37713110038")
 		(property "Reference" "D5"
-			(at 157.48 68.5799 90)
+			(at 182.88 63.4999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5276,7 +5276,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 157.48 71.1199 90)
+			(at 182.88 66.0399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5285,7 +5285,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 154.94 69.85 0)
+			(at 180.34 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5294,7 +5294,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 154.94 69.85 0)
+			(at 180.34 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5303,7 +5303,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 154.94 69.85 0)
+			(at 180.34 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5312,7 +5312,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 154.94 69.85 0)
+			(at 180.34 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5321,7 +5321,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 154.94 69.85 0)
+			(at 180.34 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5346,7 +5346,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 86.36 209.55 90)
+		(at 111.76 204.47 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5355,7 +5355,7 @@
 		(fields_autoplaced yes)
 		(uuid "2796482c-6ca6-4312-8ed2-91cb82a50d9e")
 		(property "Reference" "D32"
-			(at 88.9 208.2799 90)
+			(at 114.3 203.1999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5364,7 +5364,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 88.9 210.8199 90)
+			(at 114.3 205.7399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5373,7 +5373,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 86.36 209.55 0)
+			(at 111.76 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5382,7 +5382,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 86.36 209.55 0)
+			(at 111.76 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5391,7 +5391,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 86.36 209.55 0)
+			(at 111.76 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5400,7 +5400,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 86.36 209.55 0)
+			(at 111.76 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5409,7 +5409,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 86.36 209.55 0)
+			(at 111.76 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5434,7 +5434,7 @@
 	)
 	(symbol
 		(lib_id "RP2040-Zero:RP2040-Zero")
-		(at 223.52 185.42 0)
+		(at 309.88 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5443,7 +5443,7 @@
 		(fields_autoplaced yes)
 		(uuid "27d75069-2eaa-41a9-90ae-fee1e0b18e2f")
 		(property "Reference" "mcu.r1"
-			(at 223.52 172.72 0)
+			(at 309.88 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5451,7 +5451,7 @@
 			)
 		)
 		(property "Value" "RP2040-Zero"
-			(at 223.52 175.26 0)
+			(at 309.88 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5459,7 +5459,7 @@
 			)
 		)
 		(property "Footprint" "RP2040-Zero:RP2040 Zero"
-			(at 218.44 185.42 0)
+			(at 304.8 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5468,7 +5468,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 185.42 0)
+			(at 304.8 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5477,7 +5477,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 223.52 185.42 0)
+			(at 309.88 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5565,7 +5565,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 104.14 180)
+		(at 83.82 99.06 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5574,7 +5574,7 @@
 		(fields_autoplaced yes)
 		(uuid "2bd0cb1d-1979-4777-9261-825b699d5bfc")
 		(property "Reference" "SW13"
-			(at 58.42 99.06 0)
+			(at 83.82 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5582,7 +5582,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 101.6 0)
+			(at 83.82 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5590,7 +5590,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 58.42 109.22 0)
+			(at 83.82 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5599,7 +5599,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 58.42 109.22 0)
+			(at 83.82 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5608,7 +5608,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 58.42 104.14 0)
+			(at 83.82 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5633,7 +5633,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 132.08 247.65 90)
+		(at 157.48 242.57 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5642,7 +5642,7 @@
 		(fields_autoplaced yes)
 		(uuid "2df31539-8b95-411b-b830-1a9e71aca1f2")
 		(property "Reference" "D46"
-			(at 134.62 246.3799 90)
+			(at 160.02 241.2999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5651,7 +5651,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 134.62 248.9199 90)
+			(at 160.02 243.8399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5660,7 +5660,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 132.08 247.65 0)
+			(at 157.48 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5669,7 +5669,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 132.08 247.65 0)
+			(at 157.48 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5678,7 +5678,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 132.08 247.65 0)
+			(at 157.48 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5687,7 +5687,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 132.08 247.65 0)
+			(at 157.48 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5696,7 +5696,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 132.08 247.65 0)
+			(at 157.48 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5721,7 +5721,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 127 85.09 180)
+		(at 152.4 80.01 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5730,7 +5730,7 @@
 		(fields_autoplaced yes)
 		(uuid "30c87050-68f0-4eed-ac62-ff2d2b6067d5")
 		(property "Reference" "SW10"
-			(at 127 80.01 0)
+			(at 152.4 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5738,7 +5738,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 127 82.55 0)
+			(at 152.4 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5746,7 +5746,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 127 90.17 0)
+			(at 152.4 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5755,7 +5755,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 90.17 0)
+			(at 152.4 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5764,7 +5764,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 127 85.09 0)
+			(at 152.4 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5789,7 +5789,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 109.22 69.85 90)
+		(at 134.62 64.77 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5798,7 +5798,7 @@
 		(fields_autoplaced yes)
 		(uuid "3544a8f6-6713-48f8-b69f-449bfb2b1b1a")
 		(property "Reference" "D3"
-			(at 111.76 68.5799 90)
+			(at 137.16 63.4999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5807,7 +5807,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 111.76 71.1199 90)
+			(at 137.16 66.0399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5816,7 +5816,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 109.22 69.85 0)
+			(at 134.62 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5825,7 +5825,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 109.22 69.85 0)
+			(at 134.62 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5834,7 +5834,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 109.22 69.85 0)
+			(at 134.62 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5843,7 +5843,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 109.22 69.85 0)
+			(at 134.62 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5852,7 +5852,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 109.22 69.85 0)
+			(at 134.62 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5877,7 +5877,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 104.14 243.84 180)
+		(at 129.54 238.76 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5886,7 +5886,7 @@
 		(fields_autoplaced yes)
 		(uuid "37a4dea2-1726-445f-8eed-d20fcdfd99a8")
 		(property "Reference" "SW45"
-			(at 104.14 238.76 0)
+			(at 129.54 233.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5894,7 +5894,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 104.14 241.3 0)
+			(at 129.54 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5902,7 +5902,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 104.14 248.92 0)
+			(at 129.54 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5911,7 +5911,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 104.14 248.92 0)
+			(at 129.54 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5920,7 +5920,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 243.84 0)
+			(at 129.54 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5945,7 +5945,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 63.5 127 90)
+		(at 88.9 121.92 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5954,7 +5954,7 @@
 		(fields_autoplaced yes)
 		(uuid "3aaaa359-6489-4efd-b2d7-5fe98366fe25")
 		(property "Reference" "D19"
-			(at 66.04 125.7299 90)
+			(at 91.44 120.6499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5963,7 +5963,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 66.04 128.2699 90)
+			(at 91.44 123.1899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5972,7 +5972,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 63.5 127 0)
+			(at 88.9 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5981,7 +5981,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 63.5 127 0)
+			(at 88.9 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5990,7 +5990,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 63.5 127 0)
+			(at 88.9 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5999,7 +5999,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 63.5 127 0)
+			(at 88.9 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6008,7 +6008,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 127 0)
+			(at 88.9 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6033,7 +6033,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 149.86 104.14 180)
+		(at 175.26 99.06 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6042,7 +6042,7 @@
 		(fields_autoplaced yes)
 		(uuid "409df012-7154-46cb-abb6-061756986e4c")
 		(property "Reference" "SW17"
-			(at 149.86 99.06 0)
+			(at 175.26 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6050,7 +6050,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 149.86 101.6 0)
+			(at 175.26 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6058,7 +6058,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 149.86 109.22 0)
+			(at 175.26 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6067,7 +6067,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 109.22 0)
+			(at 175.26 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6076,7 +6076,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 149.86 104.14 0)
+			(at 175.26 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6101,7 +6101,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 104.14 224.79 180)
+		(at 129.54 219.71 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6110,7 +6110,7 @@
 		(fields_autoplaced yes)
 		(uuid "44043f55-4407-4769-bd06-87324f43b9c0")
 		(property "Reference" "SW39"
-			(at 104.14 219.71 0)
+			(at 129.54 214.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6118,7 +6118,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 104.14 222.25 0)
+			(at 129.54 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6126,7 +6126,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 104.14 229.87 0)
+			(at 129.54 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6135,7 +6135,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 104.14 229.87 0)
+			(at 129.54 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6144,7 +6144,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 224.79 0)
+			(at 129.54 219.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6169,7 +6169,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 127 224.79 180)
+		(at 152.4 219.71 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6178,7 +6178,7 @@
 		(fields_autoplaced yes)
 		(uuid "44156d86-f6bb-45c6-942b-5be1b130c63a")
 		(property "Reference" "SW40"
-			(at 127 219.71 0)
+			(at 152.4 214.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6186,7 +6186,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 127 222.25 0)
+			(at 152.4 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6194,7 +6194,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 127 229.87 0)
+			(at 152.4 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6203,7 +6203,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 229.87 0)
+			(at 152.4 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6212,7 +6212,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 127 224.79 0)
+			(at 152.4 219.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6237,7 +6237,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 149.86 205.74 180)
+		(at 175.26 200.66 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6246,7 +6246,7 @@
 		(fields_autoplaced yes)
 		(uuid "4492df04-5f00-45d4-a5a5-5109a5120b02")
 		(property "Reference" "SW35"
-			(at 149.86 200.66 0)
+			(at 175.26 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6254,7 +6254,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 149.86 203.2 0)
+			(at 175.26 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6262,7 +6262,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 149.86 210.82 0)
+			(at 175.26 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6271,7 +6271,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 210.82 0)
+			(at 175.26 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6280,7 +6280,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 149.86 205.74 0)
+			(at 175.26 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6305,7 +6305,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 63.5 88.9 90)
+		(at 88.9 83.82 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6314,7 +6314,7 @@
 		(fields_autoplaced yes)
 		(uuid "44da5410-8c20-4248-8a84-e68318a5c8b7")
 		(property "Reference" "D7"
-			(at 66.04 87.6299 90)
+			(at 91.44 82.5499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6323,7 +6323,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 66.04 90.1699 90)
+			(at 91.44 85.0899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6332,7 +6332,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 63.5 88.9 0)
+			(at 88.9 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6341,7 +6341,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 63.5 88.9 0)
+			(at 88.9 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6350,7 +6350,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 63.5 88.9 0)
+			(at 88.9 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6359,7 +6359,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 63.5 88.9 0)
+			(at 88.9 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6368,7 +6368,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 88.9 0)
+			(at 88.9 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6393,7 +6393,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 177.8 88.9 90)
+		(at 203.2 83.82 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6402,7 +6402,7 @@
 		(fields_autoplaced yes)
 		(uuid "455cb86c-2d1b-47cc-a25c-cafa21643c47")
 		(property "Reference" "D12"
-			(at 180.34 87.6299 90)
+			(at 205.74 82.5499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6411,7 +6411,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 180.34 90.1699 90)
+			(at 205.74 85.0899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6420,7 +6420,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 177.8 88.9 0)
+			(at 203.2 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6429,7 +6429,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 177.8 88.9 0)
+			(at 203.2 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6438,7 +6438,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 177.8 88.9 0)
+			(at 203.2 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6447,7 +6447,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 177.8 88.9 0)
+			(at 203.2 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6456,7 +6456,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 88.9 0)
+			(at 203.2 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6481,7 +6481,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 63.5 228.6 90)
+		(at 88.9 223.52 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6490,7 +6490,7 @@
 		(fields_autoplaced yes)
 		(uuid "476b58e8-4a12-4c2a-9b39-b92b3f3d4b73")
 		(property "Reference" "D37"
-			(at 66.04 227.3299 90)
+			(at 91.44 222.2499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6499,7 +6499,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 66.04 229.8699 90)
+			(at 91.44 224.7899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6508,7 +6508,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 63.5 228.6 0)
+			(at 88.9 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6517,7 +6517,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 63.5 228.6 0)
+			(at 88.9 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6526,7 +6526,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 63.5 228.6 0)
+			(at 88.9 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6535,7 +6535,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 63.5 228.6 0)
+			(at 88.9 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6544,7 +6544,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 228.6 0)
+			(at 88.9 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6569,7 +6569,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 66.04 180)
+		(at 106.68 60.96 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6578,7 +6578,7 @@
 		(fields_autoplaced yes)
 		(uuid "4b3c4750-0a73-4417-942e-576db9e24416")
 		(property "Reference" "SW2"
-			(at 81.28 60.96 0)
+			(at 106.68 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6586,7 +6586,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 81.28 63.5 0)
+			(at 106.68 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6594,7 +6594,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 81.28 71.12 0)
+			(at 106.68 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6603,7 +6603,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 71.12 0)
+			(at 106.68 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6612,7 +6612,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 66.04 0)
+			(at 106.68 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6637,7 +6637,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 245.11 176.53 0)
+		(at 331.47 176.53 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6646,7 +6646,7 @@
 		(fields_autoplaced yes)
 		(uuid "51a453de-b073-4f89-a4bf-c024bc454836")
 		(property "Reference" "#PWR04"
-			(at 245.11 182.88 0)
+			(at 331.47 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6655,7 +6655,7 @@
 			)
 		)
 		(property "Value" "GND1"
-			(at 247.65 177.7999 0)
+			(at 334.01 177.7999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6664,7 +6664,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 245.11 176.53 0)
+			(at 331.47 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6673,7 +6673,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 176.53 0)
+			(at 331.47 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6682,7 +6682,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 245.11 176.53 0)
+			(at 331.47 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6704,7 +6704,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 63.5 69.85 90)
+		(at 88.9 64.77 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6713,7 +6713,7 @@
 		(fields_autoplaced yes)
 		(uuid "53734f61-6260-44e0-ab56-dccc501411a4")
 		(property "Reference" "D1"
-			(at 66.04 68.5799 90)
+			(at 91.44 63.4999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6722,7 +6722,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 66.04 71.1199 90)
+			(at 91.44 66.0399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6731,7 +6731,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 63.5 69.85 0)
+			(at 88.9 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6740,7 +6740,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 63.5 69.85 0)
+			(at 88.9 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6749,7 +6749,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 63.5 69.85 0)
+			(at 88.9 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6758,7 +6758,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 63.5 69.85 0)
+			(at 88.9 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6767,7 +6767,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 69.85 0)
+			(at 88.9 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6792,7 +6792,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 172.72 224.79 180)
+		(at 198.12 219.71 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6801,7 +6801,7 @@
 		(fields_autoplaced yes)
 		(uuid "54ad1981-acb1-4dba-8a02-87dc47af9c22")
 		(property "Reference" "SW42"
-			(at 172.72 219.71 0)
+			(at 198.12 214.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6809,7 +6809,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 172.72 222.25 0)
+			(at 198.12 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6817,7 +6817,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 172.72 229.87 0)
+			(at 198.12 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6826,7 +6826,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 229.87 0)
+			(at 198.12 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6835,7 +6835,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 172.72 224.79 0)
+			(at 198.12 219.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6860,7 +6860,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 109.22 127 90)
+		(at 134.62 121.92 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6869,7 +6869,7 @@
 		(fields_autoplaced yes)
 		(uuid "582abf63-282f-4554-ba61-9811a5845dd3")
 		(property "Reference" "D21"
-			(at 111.76 125.7299 90)
+			(at 137.16 120.6499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6878,7 +6878,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 111.76 128.2699 90)
+			(at 137.16 123.1899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6887,7 +6887,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 109.22 127 0)
+			(at 134.62 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6896,7 +6896,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 109.22 127 0)
+			(at 134.62 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6905,7 +6905,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 109.22 127 0)
+			(at 134.62 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6914,7 +6914,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 109.22 127 0)
+			(at 134.62 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6923,7 +6923,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 109.22 127 0)
+			(at 134.62 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6948,7 +6948,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 86.36 88.9 90)
+		(at 111.76 83.82 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6957,7 +6957,7 @@
 		(fields_autoplaced yes)
 		(uuid "595fd736-9e05-4fef-b1e5-c9bc38f44530")
 		(property "Reference" "D8"
-			(at 88.9 87.6299 90)
+			(at 114.3 82.5499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6966,7 +6966,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 88.9 90.1699 90)
+			(at 114.3 85.0899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6975,7 +6975,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 86.36 88.9 0)
+			(at 111.76 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6984,7 +6984,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 86.36 88.9 0)
+			(at 111.76 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6993,7 +6993,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 86.36 88.9 0)
+			(at 111.76 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7002,7 +7002,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 86.36 88.9 0)
+			(at 111.76 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7011,7 +7011,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 86.36 88.9 0)
+			(at 111.76 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7036,7 +7036,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 186.69 180)
+		(at 83.82 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7045,7 +7045,7 @@
 		(fields_autoplaced yes)
 		(uuid "5a4b0db5-b040-4699-aa01-c3d65a2e4e85")
 		(property "Reference" "SW25"
-			(at 58.42 181.61 0)
+			(at 83.82 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7053,7 +7053,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 184.15 0)
+			(at 83.82 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7061,7 +7061,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 58.42 191.77 0)
+			(at 83.82 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7070,7 +7070,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 58.42 191.77 0)
+			(at 83.82 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7079,7 +7079,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 58.42 186.69 0)
+			(at 83.82 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7104,7 +7104,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 154.94 127 90)
+		(at 180.34 121.92 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7113,7 +7113,7 @@
 		(fields_autoplaced yes)
 		(uuid "5ccb2946-c195-403e-833b-ada7358887c9")
 		(property "Reference" "D23"
-			(at 157.48 125.7299 90)
+			(at 182.88 120.6499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7122,7 +7122,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 157.48 128.2699 90)
+			(at 182.88 123.1899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7131,7 +7131,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 154.94 127 0)
+			(at 180.34 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7140,7 +7140,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 154.94 127 0)
+			(at 180.34 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7149,7 +7149,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 154.94 127 0)
+			(at 180.34 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7158,7 +7158,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 154.94 127 0)
+			(at 180.34 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7167,7 +7167,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 154.94 127 0)
+			(at 180.34 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7192,7 +7192,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 149.86 123.19 180)
+		(at 175.26 118.11 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7201,7 +7201,7 @@
 		(fields_autoplaced yes)
 		(uuid "601ea03c-c26f-4b06-981b-89df05ab9617")
 		(property "Reference" "SW23"
-			(at 149.86 118.11 0)
+			(at 175.26 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7209,7 +7209,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 149.86 120.65 0)
+			(at 175.26 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7217,7 +7217,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 149.86 128.27 0)
+			(at 175.26 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7226,7 +7226,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 128.27 0)
+			(at 175.26 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7235,7 +7235,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 149.86 123.19 0)
+			(at 175.26 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7260,7 +7260,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 104.14 66.04 180)
+		(at 129.54 60.96 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7269,7 +7269,7 @@
 		(fields_autoplaced yes)
 		(uuid "6de59649-556a-4c82-a1be-0f3efb36ad7b")
 		(property "Reference" "SW3"
-			(at 104.14 60.96 0)
+			(at 129.54 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7277,7 +7277,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 104.14 63.5 0)
+			(at 129.54 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7285,7 +7285,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 104.14 71.12 0)
+			(at 129.54 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7294,7 +7294,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 104.14 71.12 0)
+			(at 129.54 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7303,7 +7303,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 66.04 0)
+			(at 129.54 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7328,7 +7328,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 149.86 224.79 180)
+		(at 175.26 219.71 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7337,7 +7337,7 @@
 		(fields_autoplaced yes)
 		(uuid "6ece399b-4c09-43e9-b6b6-33b2d158cd08")
 		(property "Reference" "SW41"
-			(at 149.86 219.71 0)
+			(at 175.26 214.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7345,7 +7345,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 149.86 222.25 0)
+			(at 175.26 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7353,7 +7353,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 149.86 229.87 0)
+			(at 175.26 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7362,7 +7362,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 229.87 0)
+			(at 175.26 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7371,7 +7371,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 149.86 224.79 0)
+			(at 175.26 219.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7396,7 +7396,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 132.08 190.5 90)
+		(at 157.48 185.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7405,7 +7405,7 @@
 		(fields_autoplaced yes)
 		(uuid "6ee591f3-7223-4639-97af-a8d230baab7e")
 		(property "Reference" "D28"
-			(at 134.62 189.2299 90)
+			(at 160.02 184.1499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7414,7 +7414,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 134.62 191.7699 90)
+			(at 160.02 186.6899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7423,7 +7423,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 132.08 190.5 0)
+			(at 157.48 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7432,7 +7432,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 132.08 190.5 0)
+			(at 157.48 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7441,7 +7441,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 132.08 190.5 0)
+			(at 157.48 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7450,7 +7450,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 132.08 190.5 0)
+			(at 157.48 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7459,7 +7459,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 132.08 190.5 0)
+			(at 157.48 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7484,7 +7484,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 109.22 88.9 90)
+		(at 134.62 83.82 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7493,7 +7493,7 @@
 		(fields_autoplaced yes)
 		(uuid "7075204a-84b2-4459-a04d-59ccdcf4056b")
 		(property "Reference" "D9"
-			(at 111.76 87.6299 90)
+			(at 137.16 82.5499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7502,7 +7502,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 111.76 90.1699 90)
+			(at 137.16 85.0899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7511,7 +7511,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 109.22 88.9 0)
+			(at 134.62 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7520,7 +7520,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 109.22 88.9 0)
+			(at 134.62 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7529,7 +7529,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 109.22 88.9 0)
+			(at 134.62 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7538,7 +7538,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 109.22 88.9 0)
+			(at 134.62 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7547,7 +7547,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 109.22 88.9 0)
+			(at 134.62 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7572,7 +7572,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 132.08 107.95 90)
+		(at 157.48 102.87 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7581,7 +7581,7 @@
 		(fields_autoplaced yes)
 		(uuid "78e2c5f6-d608-4637-8162-aeabbd7b070a")
 		(property "Reference" "D16"
-			(at 134.62 106.6799 90)
+			(at 160.02 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7590,7 +7590,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 134.62 109.2199 90)
+			(at 160.02 104.1399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7599,7 +7599,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 132.08 107.95 0)
+			(at 157.48 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7608,7 +7608,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 132.08 107.95 0)
+			(at 157.48 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7617,7 +7617,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 132.08 107.95 0)
+			(at 157.48 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7626,7 +7626,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 132.08 107.95 0)
+			(at 157.48 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7635,7 +7635,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 132.08 107.95 0)
+			(at 157.48 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7660,7 +7660,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 172.72 186.69 180)
+		(at 198.12 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7669,7 +7669,7 @@
 		(fields_autoplaced yes)
 		(uuid "7d634442-1ccb-48d2-b2ea-5a32a8ca3de7")
 		(property "Reference" "SW30"
-			(at 172.72 181.61 0)
+			(at 198.12 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7677,7 +7677,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 172.72 184.15 0)
+			(at 198.12 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7685,7 +7685,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 172.72 191.77 0)
+			(at 198.12 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7694,7 +7694,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 191.77 0)
+			(at 198.12 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7703,7 +7703,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 172.72 186.69 0)
+			(at 198.12 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7728,7 +7728,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 186.69 180)
+		(at 106.68 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7737,7 +7737,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e86fe32-94e8-407d-bb16-d693bf753e8a")
 		(property "Reference" "SW26"
-			(at 81.28 181.61 0)
+			(at 106.68 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7745,7 +7745,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 81.28 184.15 0)
+			(at 106.68 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7753,7 +7753,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 81.28 191.77 0)
+			(at 106.68 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7762,7 +7762,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 191.77 0)
+			(at 106.68 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7771,7 +7771,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 186.69 0)
+			(at 106.68 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7796,7 +7796,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 86.36 228.6 90)
+		(at 111.76 223.52 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7805,7 +7805,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f1be605-ac49-4fc5-8636-344e0cedc415")
 		(property "Reference" "D38"
-			(at 88.9 227.3299 90)
+			(at 114.3 222.2499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7814,7 +7814,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 88.9 229.8699 90)
+			(at 114.3 224.7899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7823,7 +7823,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 86.36 228.6 0)
+			(at 111.76 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7832,7 +7832,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 86.36 228.6 0)
+			(at 111.76 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7841,7 +7841,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 86.36 228.6 0)
+			(at 111.76 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7850,7 +7850,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 86.36 228.6 0)
+			(at 111.76 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7859,7 +7859,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 86.36 228.6 0)
+			(at 111.76 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7884,7 +7884,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 172.72 85.09 180)
+		(at 198.12 80.01 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7893,7 +7893,7 @@
 		(fields_autoplaced yes)
 		(uuid "80e3a6d8-96f7-48dc-bc51-71ef60697f75")
 		(property "Reference" "SW12"
-			(at 172.72 80.01 0)
+			(at 198.12 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7901,7 +7901,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 172.72 82.55 0)
+			(at 198.12 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7909,7 +7909,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 172.72 90.17 0)
+			(at 198.12 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7918,7 +7918,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 90.17 0)
+			(at 198.12 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7927,7 +7927,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 172.72 85.09 0)
+			(at 198.12 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7952,7 +7952,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 109.22 209.55 90)
+		(at 134.62 204.47 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7961,7 +7961,7 @@
 		(fields_autoplaced yes)
 		(uuid "82c72e70-4f94-49d0-965f-309fab85a576")
 		(property "Reference" "D33"
-			(at 111.76 208.2799 90)
+			(at 137.16 203.1999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7970,7 +7970,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 111.76 210.8199 90)
+			(at 137.16 205.7399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7979,7 +7979,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 109.22 209.55 0)
+			(at 134.62 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7988,7 +7988,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 109.22 209.55 0)
+			(at 134.62 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7997,7 +7997,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 109.22 209.55 0)
+			(at 134.62 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8006,7 +8006,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 109.22 209.55 0)
+			(at 134.62 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8015,7 +8015,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 109.22 209.55 0)
+			(at 134.62 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8040,7 +8040,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 205.74 180)
+		(at 83.82 200.66 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8049,7 +8049,7 @@
 		(fields_autoplaced yes)
 		(uuid "832607c5-21be-4542-9ed9-f8b89598a85a")
 		(property "Reference" "SW31"
-			(at 58.42 200.66 0)
+			(at 83.82 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8057,7 +8057,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 203.2 0)
+			(at 83.82 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8065,7 +8065,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 58.42 210.82 0)
+			(at 83.82 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8074,7 +8074,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 58.42 210.82 0)
+			(at 83.82 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8083,7 +8083,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 58.42 205.74 0)
+			(at 83.82 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8108,7 +8108,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 127 66.04 180)
+		(at 152.4 60.96 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8117,7 +8117,7 @@
 		(fields_autoplaced yes)
 		(uuid "83df29b9-f640-4349-866d-f0e297424262")
 		(property "Reference" "SW4"
-			(at 127 60.96 0)
+			(at 152.4 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8125,7 +8125,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 127 63.5 0)
+			(at 152.4 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8133,7 +8133,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 127 71.12 0)
+			(at 152.4 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8142,7 +8142,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 71.12 0)
+			(at 152.4 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8151,7 +8151,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 127 66.04 0)
+			(at 152.4 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8176,7 +8176,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 224.79 180)
+		(at 83.82 219.71 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8185,7 +8185,7 @@
 		(fields_autoplaced yes)
 		(uuid "84fd6a0c-bc6f-4788-ba1d-57f2f4a07992")
 		(property "Reference" "SW37"
-			(at 58.42 219.71 0)
+			(at 83.82 214.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8193,7 +8193,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 222.25 0)
+			(at 83.82 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8201,7 +8201,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 58.42 229.87 0)
+			(at 83.82 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8210,7 +8210,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 58.42 229.87 0)
+			(at 83.82 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8219,7 +8219,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 58.42 224.79 0)
+			(at 83.82 219.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8244,7 +8244,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 172.72 205.74 180)
+		(at 198.12 200.66 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8253,7 +8253,7 @@
 		(fields_autoplaced yes)
 		(uuid "8685eefd-a6f0-4b12-baa7-d289c15cc268")
 		(property "Reference" "SW36"
-			(at 172.72 200.66 0)
+			(at 198.12 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8261,7 +8261,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 172.72 203.2 0)
+			(at 198.12 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8269,7 +8269,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 172.72 210.82 0)
+			(at 198.12 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8278,7 +8278,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 210.82 0)
+			(at 198.12 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8287,7 +8287,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 172.72 205.74 0)
+			(at 198.12 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8312,7 +8312,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 154.94 228.6 90)
+		(at 180.34 223.52 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8321,7 +8321,7 @@
 		(fields_autoplaced yes)
 		(uuid "86dfa8cb-1a9f-4657-9577-3e0c4d209e95")
 		(property "Reference" "D41"
-			(at 157.48 227.3299 90)
+			(at 182.88 222.2499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8330,7 +8330,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 157.48 229.8699 90)
+			(at 182.88 224.7899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8339,7 +8339,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 154.94 228.6 0)
+			(at 180.34 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8348,7 +8348,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 154.94 228.6 0)
+			(at 180.34 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8357,7 +8357,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 154.94 228.6 0)
+			(at 180.34 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8366,7 +8366,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 154.94 228.6 0)
+			(at 180.34 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8375,7 +8375,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 154.94 228.6 0)
+			(at 180.34 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8400,7 +8400,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 123.19 180)
+		(at 106.68 118.11 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8409,7 +8409,7 @@
 		(fields_autoplaced yes)
 		(uuid "880ab8aa-2fcd-4b5e-8373-cff69be116c3")
 		(property "Reference" "SW20"
-			(at 81.28 118.11 0)
+			(at 106.68 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8417,7 +8417,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 81.28 120.65 0)
+			(at 106.68 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8425,7 +8425,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 81.28 128.27 0)
+			(at 106.68 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8434,7 +8434,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 128.27 0)
+			(at 106.68 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8443,7 +8443,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 123.19 0)
+			(at 106.68 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8468,7 +8468,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 109.22 228.6 90)
+		(at 134.62 223.52 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8477,7 +8477,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c8d7020-6a9d-4e9c-bfa7-e58bf00cc628")
 		(property "Reference" "D39"
-			(at 111.76 227.3299 90)
+			(at 137.16 222.2499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8486,7 +8486,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 111.76 229.8699 90)
+			(at 137.16 224.7899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8495,7 +8495,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 109.22 228.6 0)
+			(at 134.62 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8504,7 +8504,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 109.22 228.6 0)
+			(at 134.62 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8513,7 +8513,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 109.22 228.6 0)
+			(at 134.62 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8522,7 +8522,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 109.22 228.6 0)
+			(at 134.62 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8531,7 +8531,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 109.22 228.6 0)
+			(at 134.62 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8556,7 +8556,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 172.72 66.04 180)
+		(at 198.12 60.96 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8565,7 +8565,7 @@
 		(fields_autoplaced yes)
 		(uuid "8d776332-84ae-4a35-a505-35a61801cb04")
 		(property "Reference" "SW6"
-			(at 172.72 60.96 0)
+			(at 198.12 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8573,7 +8573,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 172.72 63.5 0)
+			(at 198.12 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8581,7 +8581,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 172.72 71.12 0)
+			(at 198.12 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8590,7 +8590,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 71.12 0)
+			(at 198.12 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8599,7 +8599,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 172.72 66.04 0)
+			(at 198.12 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8624,7 +8624,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 154.94 190.5 90)
+		(at 180.34 185.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8633,7 +8633,7 @@
 		(fields_autoplaced yes)
 		(uuid "8da3007b-34fe-45be-8edf-72c65e108807")
 		(property "Reference" "D29"
-			(at 157.48 189.2299 90)
+			(at 182.88 184.1499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8642,7 +8642,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 157.48 191.7699 90)
+			(at 182.88 186.6899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8651,7 +8651,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 154.94 190.5 0)
+			(at 180.34 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8660,7 +8660,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 154.94 190.5 0)
+			(at 180.34 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8669,7 +8669,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 154.94 190.5 0)
+			(at 180.34 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8678,7 +8678,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 154.94 190.5 0)
+			(at 180.34 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8687,7 +8687,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 154.94 190.5 0)
+			(at 180.34 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8712,7 +8712,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 104.14 186.69 180)
+		(at 129.54 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8721,7 +8721,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ebe434d-80ef-4edc-80d1-24bd3a50e884")
 		(property "Reference" "SW27"
-			(at 104.14 181.61 0)
+			(at 129.54 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8729,7 +8729,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 104.14 184.15 0)
+			(at 129.54 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8737,7 +8737,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 104.14 191.77 0)
+			(at 129.54 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8746,7 +8746,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 104.14 191.77 0)
+			(at 129.54 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8755,7 +8755,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 186.69 0)
+			(at 129.54 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8780,7 +8780,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 132.08 88.9 90)
+		(at 157.48 83.82 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8789,7 +8789,7 @@
 		(fields_autoplaced yes)
 		(uuid "95b1f849-66b8-4e7a-ba5e-e62a0714ad89")
 		(property "Reference" "D10"
-			(at 134.62 87.6299 90)
+			(at 160.02 82.5499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8798,7 +8798,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 134.62 90.1699 90)
+			(at 160.02 85.0899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8807,7 +8807,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 132.08 88.9 0)
+			(at 157.48 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8816,7 +8816,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 132.08 88.9 0)
+			(at 157.48 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8825,7 +8825,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 132.08 88.9 0)
+			(at 157.48 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8834,7 +8834,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 132.08 88.9 0)
+			(at 157.48 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8843,7 +8843,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 132.08 88.9 0)
+			(at 157.48 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8868,7 +8868,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 199.39 59.69 90)
+		(at 285.75 59.69 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8877,7 +8877,7 @@
 		(fields_autoplaced yes)
 		(uuid "9c3af0f5-6a5a-4ca8-aa0b-43c06cab2ac4")
 		(property "Reference" "R1"
-			(at 199.39 53.34 90)
+			(at 285.75 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8885,15 +8885,15 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 199.39 55.88 90)
+			(at 285.75 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 199.644 58.674 90)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 286.004 58.674 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8902,7 +8902,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 199.39 59.69 0)
+			(at 285.75 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8911,7 +8911,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 199.39 59.69 0)
+			(at 285.75 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8936,7 +8936,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 149.86 243.84 180)
+		(at 175.26 238.76 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8945,7 +8945,7 @@
 		(fields_autoplaced yes)
 		(uuid "9d9003b9-f0b1-41ba-a3bd-3375b86fb417")
 		(property "Reference" "SW47"
-			(at 149.86 238.76 0)
+			(at 175.26 233.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8953,7 +8953,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 149.86 241.3 0)
+			(at 175.26 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8961,7 +8961,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 149.86 248.92 0)
+			(at 175.26 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8970,7 +8970,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 248.92 0)
+			(at 175.26 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8979,7 +8979,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 149.86 243.84 0)
+			(at 175.26 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9004,7 +9004,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 104.14 180)
+		(at 106.68 99.06 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9013,7 +9013,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e0dee9b-ed97-4484-abab-fded646ecbcd")
 		(property "Reference" "SW14"
-			(at 81.28 99.06 0)
+			(at 106.68 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9021,7 +9021,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 81.28 101.6 0)
+			(at 106.68 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9029,7 +9029,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 81.28 109.22 0)
+			(at 106.68 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9038,7 +9038,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 109.22 0)
+			(at 106.68 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9047,7 +9047,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 104.14 0)
+			(at 106.68 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9072,7 +9072,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 63.5 209.55 90)
+		(at 88.9 204.47 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9081,7 +9081,7 @@
 		(fields_autoplaced yes)
 		(uuid "a19b6adc-629b-465c-9fc6-47874a9e6de6")
 		(property "Reference" "D31"
-			(at 66.04 208.2799 90)
+			(at 91.44 203.1999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9090,7 +9090,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 66.04 210.8199 90)
+			(at 91.44 205.7399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9099,7 +9099,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 63.5 209.55 0)
+			(at 88.9 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9108,7 +9108,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 63.5 209.55 0)
+			(at 88.9 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9117,7 +9117,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 63.5 209.55 0)
+			(at 88.9 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9126,7 +9126,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 63.5 209.55 0)
+			(at 88.9 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9135,7 +9135,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 209.55 0)
+			(at 88.9 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9160,7 +9160,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:AudioJack4")
-		(at 254 66.04 180)
+		(at 340.36 66.04 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9169,7 +9169,7 @@
 		(fields_autoplaced yes)
 		(uuid "a49dfac2-38f6-4541-a0bb-895090daa747")
 		(property "Reference" "J1"
-			(at 262.89 62.8649 0)
+			(at 349.25 62.8649 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9178,7 +9178,7 @@
 			)
 		)
 		(property "Value" "TRRS"
-			(at 262.89 65.4049 0)
+			(at 349.25 65.4049 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9187,7 +9187,7 @@
 			)
 		)
 		(property "Footprint" "TRRS-4-pin:TRRS-4-pin"
-			(at 254 66.04 0)
+			(at 340.36 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9196,7 +9196,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 254 66.04 0)
+			(at 340.36 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9205,7 +9205,7 @@
 			)
 		)
 		(property "Description" "Audio Jack, 4 Poles (TRRS)"
-			(at 254 66.04 0)
+			(at 340.36 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9236,7 +9236,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 109.22 247.65 90)
+		(at 134.62 242.57 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9245,7 +9245,7 @@
 		(fields_autoplaced yes)
 		(uuid "a9696ea6-e8da-40a0-a29d-5b2f64c56933")
 		(property "Reference" "D45"
-			(at 111.76 246.3799 90)
+			(at 137.16 241.2999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9254,7 +9254,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 111.76 248.9199 90)
+			(at 137.16 243.8399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9263,7 +9263,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 109.22 247.65 0)
+			(at 134.62 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9272,7 +9272,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 109.22 247.65 0)
+			(at 134.62 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9281,7 +9281,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 109.22 247.65 0)
+			(at 134.62 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9290,7 +9290,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 109.22 247.65 0)
+			(at 134.62 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9299,7 +9299,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 109.22 247.65 0)
+			(at 134.62 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9324,7 +9324,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 172.72 123.19 180)
+		(at 198.12 118.11 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9333,7 +9333,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa114e4a-7bb3-4523-926e-f62d9f75f4db")
 		(property "Reference" "SW24"
-			(at 172.72 118.11 0)
+			(at 198.12 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9341,7 +9341,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 172.72 120.65 0)
+			(at 198.12 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9349,7 +9349,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 172.72 128.27 0)
+			(at 198.12 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9358,7 +9358,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 128.27 0)
+			(at 198.12 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9367,7 +9367,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 172.72 123.19 0)
+			(at 198.12 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9392,7 +9392,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 243.84 180)
+		(at 106.68 238.76 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9401,7 +9401,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa4a4e95-4ef4-4361-bcc9-1a6e2e7d261a")
 		(property "Reference" "SW44"
-			(at 81.28 238.76 0)
+			(at 106.68 233.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9409,7 +9409,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 81.28 241.3 0)
+			(at 106.68 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9417,7 +9417,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 81.28 248.92 0)
+			(at 106.68 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9426,7 +9426,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 248.92 0)
+			(at 106.68 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9435,7 +9435,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 243.84 0)
+			(at 106.68 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9460,7 +9460,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 127 186.69 180)
+		(at 152.4 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9469,7 +9469,7 @@
 		(fields_autoplaced yes)
 		(uuid "ab122137-894d-4e8a-a9a1-6b042d5ead41")
 		(property "Reference" "SW28"
-			(at 127 181.61 0)
+			(at 152.4 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9477,7 +9477,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 127 184.15 0)
+			(at 152.4 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9485,7 +9485,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 127 191.77 0)
+			(at 152.4 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9494,7 +9494,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 191.77 0)
+			(at 152.4 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9503,7 +9503,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 127 186.69 0)
+			(at 152.4 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9528,7 +9528,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 177.8 209.55 90)
+		(at 203.2 204.47 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9537,7 +9537,7 @@
 		(fields_autoplaced yes)
 		(uuid "ace0c67d-e9d7-4307-a990-079654b1be79")
 		(property "Reference" "D36"
-			(at 180.34 208.2799 90)
+			(at 205.74 203.1999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9546,7 +9546,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 180.34 210.8199 90)
+			(at 205.74 205.7399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9555,7 +9555,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 177.8 209.55 0)
+			(at 203.2 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9564,7 +9564,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 177.8 209.55 0)
+			(at 203.2 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9573,7 +9573,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 177.8 209.55 0)
+			(at 203.2 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9582,7 +9582,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 177.8 209.55 0)
+			(at 203.2 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9591,7 +9591,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 209.55 0)
+			(at 203.2 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9616,7 +9616,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 104.14 104.14 180)
+		(at 129.54 99.06 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9625,7 +9625,7 @@
 		(fields_autoplaced yes)
 		(uuid "afcfc23e-62a5-4351-b69b-93e71fecd476")
 		(property "Reference" "SW15"
-			(at 104.14 99.06 0)
+			(at 129.54 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9633,7 +9633,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 104.14 101.6 0)
+			(at 129.54 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9641,7 +9641,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 104.14 109.22 0)
+			(at 129.54 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9650,7 +9650,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 104.14 109.22 0)
+			(at 129.54 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9659,7 +9659,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 104.14 0)
+			(at 129.54 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9684,7 +9684,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 85.09 180)
+		(at 83.82 80.01 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9693,7 +9693,7 @@
 		(fields_autoplaced yes)
 		(uuid "b2ada3fe-03e5-4d0f-882a-8600f7158415")
 		(property "Reference" "SW7"
-			(at 58.42 80.01 0)
+			(at 83.82 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9701,7 +9701,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 82.55 0)
+			(at 83.82 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9709,7 +9709,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 58.42 90.17 0)
+			(at 83.82 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9718,7 +9718,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 58.42 90.17 0)
+			(at 83.82 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9727,7 +9727,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 58.42 85.09 0)
+			(at 83.82 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9752,7 +9752,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 104.14 123.19 180)
+		(at 129.54 118.11 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9761,7 +9761,7 @@
 		(fields_autoplaced yes)
 		(uuid "b3a411a0-5393-49ab-aea1-42c61cfe25bf")
 		(property "Reference" "SW21"
-			(at 104.14 118.11 0)
+			(at 129.54 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9769,7 +9769,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 104.14 120.65 0)
+			(at 129.54 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9777,7 +9777,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 104.14 128.27 0)
+			(at 129.54 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9786,7 +9786,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 104.14 128.27 0)
+			(at 129.54 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9795,7 +9795,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 123.19 0)
+			(at 129.54 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9820,7 +9820,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 154.94 88.9 90)
+		(at 180.34 83.82 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9829,7 +9829,7 @@
 		(fields_autoplaced yes)
 		(uuid "b48e02e5-8b3a-4ea1-ae09-860761fd35c1")
 		(property "Reference" "D11"
-			(at 157.48 87.6299 90)
+			(at 182.88 82.5499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9838,7 +9838,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 157.48 90.1699 90)
+			(at 182.88 85.0899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9847,7 +9847,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 154.94 88.9 0)
+			(at 180.34 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9856,7 +9856,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 154.94 88.9 0)
+			(at 180.34 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9865,7 +9865,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 154.94 88.9 0)
+			(at 180.34 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9874,7 +9874,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 154.94 88.9 0)
+			(at 180.34 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9883,7 +9883,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 154.94 88.9 0)
+			(at 180.34 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9908,7 +9908,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 66.04 180)
+		(at 83.82 60.96 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9917,7 +9917,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba9103c3-6158-4490-8765-773153461a7d")
 		(property "Reference" "SW1"
-			(at 58.42 60.96 0)
+			(at 83.82 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9925,7 +9925,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 63.5 0)
+			(at 83.82 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9933,7 +9933,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 58.42 71.12 0)
+			(at 83.82 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9942,7 +9942,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 58.42 71.12 0)
+			(at 83.82 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9951,7 +9951,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 58.42 66.04 0)
+			(at 83.82 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9976,7 +9976,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 86.36 247.65 90)
+		(at 111.76 242.57 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9985,7 +9985,7 @@
 		(fields_autoplaced yes)
 		(uuid "bc6b0491-d1bf-4044-afa0-54fd1cc6acb0")
 		(property "Reference" "D44"
-			(at 88.9 246.3799 90)
+			(at 114.3 241.2999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9994,7 +9994,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 88.9 248.9199 90)
+			(at 114.3 243.8399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10003,7 +10003,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 86.36 247.65 0)
+			(at 111.76 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10012,7 +10012,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 86.36 247.65 0)
+			(at 111.76 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10021,7 +10021,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 86.36 247.65 0)
+			(at 111.76 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10030,7 +10030,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 86.36 247.65 0)
+			(at 111.76 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10039,7 +10039,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 86.36 247.65 0)
+			(at 111.76 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10064,7 +10064,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 86.36 190.5 90)
+		(at 111.76 185.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10073,7 +10073,7 @@
 		(fields_autoplaced yes)
 		(uuid "be5867ce-c092-4f48-becc-d3bbb97cdf8d")
 		(property "Reference" "D26"
-			(at 88.9 189.2299 90)
+			(at 114.3 184.1499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10082,7 +10082,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 88.9 191.7699 90)
+			(at 114.3 186.6899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10091,7 +10091,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 86.36 190.5 0)
+			(at 111.76 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10100,7 +10100,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 86.36 190.5 0)
+			(at 111.76 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10109,7 +10109,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 86.36 190.5 0)
+			(at 111.76 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10118,7 +10118,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 86.36 190.5 0)
+			(at 111.76 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10127,7 +10127,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 86.36 190.5 0)
+			(at 111.76 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10152,7 +10152,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 62.23 0)
+		(at 279.4 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10161,7 +10161,7 @@
 		(fields_autoplaced yes)
 		(uuid "bf38c9c3-4464-437b-9857-3b817a1c0506")
 		(property "Reference" "#PWR02"
-			(at 193.04 68.58 0)
+			(at 279.4 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10170,7 +10170,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 67.31 0)
+			(at 279.4 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10178,7 +10178,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 62.23 0)
+			(at 279.4 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10187,7 +10187,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 62.23 0)
+			(at 279.4 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10196,7 +10196,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 62.23 0)
+			(at 279.4 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10218,7 +10218,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 109.22 190.5 90)
+		(at 134.62 185.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10227,7 +10227,7 @@
 		(fields_autoplaced yes)
 		(uuid "c096cfdf-04ec-454b-9ac3-7b60472206c2")
 		(property "Reference" "D27"
-			(at 111.76 189.2299 90)
+			(at 137.16 184.1499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10236,7 +10236,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 111.76 191.7699 90)
+			(at 137.16 186.6899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10245,7 +10245,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 109.22 190.5 0)
+			(at 134.62 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10254,7 +10254,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 109.22 190.5 0)
+			(at 134.62 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10263,7 +10263,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 109.22 190.5 0)
+			(at 134.62 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10272,7 +10272,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 109.22 190.5 0)
+			(at 134.62 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10281,7 +10281,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 109.22 190.5 0)
+			(at 134.62 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10306,7 +10306,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 177.8 190.5 90)
+		(at 203.2 185.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10315,7 +10315,7 @@
 		(fields_autoplaced yes)
 		(uuid "c73e3ab7-a941-40dc-858f-69c466c8a911")
 		(property "Reference" "D30"
-			(at 180.34 189.2299 90)
+			(at 205.74 184.1499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10324,7 +10324,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 180.34 191.7699 90)
+			(at 205.74 186.6899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10333,7 +10333,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 177.8 190.5 0)
+			(at 203.2 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10342,7 +10342,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 177.8 190.5 0)
+			(at 203.2 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10351,7 +10351,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 177.8 190.5 0)
+			(at 203.2 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10360,7 +10360,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 177.8 190.5 0)
+			(at 203.2 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10369,7 +10369,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 190.5 0)
+			(at 203.2 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10394,7 +10394,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 132.08 127 90)
+		(at 157.48 121.92 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10403,7 +10403,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb580448-e33a-41b6-8ed7-16d7343115af")
 		(property "Reference" "D22"
-			(at 134.62 125.7299 90)
+			(at 160.02 120.6499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10412,7 +10412,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 134.62 128.2699 90)
+			(at 160.02 123.1899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10421,7 +10421,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 132.08 127 0)
+			(at 157.48 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10430,7 +10430,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 132.08 127 0)
+			(at 157.48 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10439,7 +10439,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 132.08 127 0)
+			(at 157.48 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10448,7 +10448,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 132.08 127 0)
+			(at 157.48 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10457,7 +10457,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 132.08 127 0)
+			(at 157.48 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10482,7 +10482,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 149.86 186.69 180)
+		(at 175.26 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10491,7 +10491,7 @@
 		(fields_autoplaced yes)
 		(uuid "cf4be264-2c31-4da4-9d47-95c386f0a2a4")
 		(property "Reference" "SW29"
-			(at 149.86 181.61 0)
+			(at 175.26 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10499,7 +10499,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 149.86 184.15 0)
+			(at 175.26 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10507,7 +10507,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 149.86 191.77 0)
+			(at 175.26 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10516,7 +10516,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 191.77 0)
+			(at 175.26 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10525,7 +10525,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 149.86 186.69 0)
+			(at 175.26 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10550,7 +10550,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 109.22 107.95 90)
+		(at 134.62 102.87 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10559,7 +10559,7 @@
 		(fields_autoplaced yes)
 		(uuid "d06bb19f-2fcb-44d5-89e2-b2c7fe7de108")
 		(property "Reference" "D15"
-			(at 111.76 106.6799 90)
+			(at 137.16 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10568,7 +10568,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 111.76 109.2199 90)
+			(at 137.16 104.1399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10577,7 +10577,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 109.22 107.95 0)
+			(at 134.62 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10586,7 +10586,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 109.22 107.95 0)
+			(at 134.62 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10595,7 +10595,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 109.22 107.95 0)
+			(at 134.62 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10604,7 +10604,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 109.22 107.95 0)
+			(at 134.62 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10613,7 +10613,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 109.22 107.95 0)
+			(at 134.62 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10638,7 +10638,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 243.84 180)
+		(at 83.82 238.76 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10647,7 +10647,7 @@
 		(fields_autoplaced yes)
 		(uuid "d2ce962f-ef6c-43fa-84d3-98529e857942")
 		(property "Reference" "SW43"
-			(at 58.42 238.76 0)
+			(at 83.82 233.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10655,7 +10655,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 241.3 0)
+			(at 83.82 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10663,7 +10663,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 58.42 248.92 0)
+			(at 83.82 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10672,7 +10672,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 58.42 248.92 0)
+			(at 83.82 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10681,7 +10681,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 58.42 243.84 0)
+			(at 83.82 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10706,7 +10706,7 @@
 	)
 	(symbol
 		(lib_id "RP2040-Zero:RP2040-Zero")
-		(at 223.52 64.77 0)
+		(at 309.88 64.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10715,7 +10715,7 @@
 		(fields_autoplaced yes)
 		(uuid "d386a6cf-e704-42a3-99e6-27844e2f434f")
 		(property "Reference" "U1"
-			(at 223.52 52.07 0)
+			(at 309.88 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10723,7 +10723,7 @@
 			)
 		)
 		(property "Value" "RP2040-Zero"
-			(at 223.52 54.61 0)
+			(at 309.88 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10731,7 +10731,7 @@
 			)
 		)
 		(property "Footprint" "RP2040-Zero:RP2040 Zero"
-			(at 218.44 64.77 0)
+			(at 304.8 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10740,7 +10740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 64.77 0)
+			(at 304.8 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10749,7 +10749,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 223.52 64.77 0)
+			(at 309.88 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10837,7 +10837,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 127 123.19 180)
+		(at 152.4 118.11 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10846,7 +10846,7 @@
 		(fields_autoplaced yes)
 		(uuid "d54e6083-d7f9-488e-9915-2b6f55075a5b")
 		(property "Reference" "SW22"
-			(at 127 118.11 0)
+			(at 152.4 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10854,7 +10854,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 127 120.65 0)
+			(at 152.4 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10862,7 +10862,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 127 128.27 0)
+			(at 152.4 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10871,7 +10871,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 128.27 0)
+			(at 152.4 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10880,7 +10880,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 127 123.19 0)
+			(at 152.4 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10905,7 +10905,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 177.8 107.95 90)
+		(at 203.2 102.87 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10914,7 +10914,7 @@
 		(fields_autoplaced yes)
 		(uuid "d565c487-b0b1-42a9-a02f-aa6de34714ec")
 		(property "Reference" "D18"
-			(at 180.34 106.6799 90)
+			(at 205.74 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10923,7 +10923,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 180.34 109.2199 90)
+			(at 205.74 104.1399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10932,7 +10932,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 177.8 107.95 0)
+			(at 203.2 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10941,7 +10941,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 177.8 107.95 0)
+			(at 203.2 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10950,7 +10950,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 177.8 107.95 0)
+			(at 203.2 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10959,7 +10959,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 177.8 107.95 0)
+			(at 203.2 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10968,7 +10968,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 107.95 0)
+			(at 203.2 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10993,7 +10993,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 127 104.14 180)
+		(at 152.4 99.06 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11002,7 +11002,7 @@
 		(fields_autoplaced yes)
 		(uuid "d5daa95d-d4a8-4274-8582-7a3768a78b50")
 		(property "Reference" "SW16"
-			(at 127 99.06 0)
+			(at 152.4 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11010,7 +11010,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 127 101.6 0)
+			(at 152.4 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11018,7 +11018,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 127 109.22 0)
+			(at 152.4 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11027,7 +11027,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 109.22 0)
+			(at 152.4 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11036,7 +11036,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 127 104.14 0)
+			(at 152.4 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11061,7 +11061,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 132.08 228.6 90)
+		(at 157.48 223.52 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11070,7 +11070,7 @@
 		(fields_autoplaced yes)
 		(uuid "d73c07eb-61a7-4d32-b733-bd891071d6e7")
 		(property "Reference" "D40"
-			(at 134.62 227.3299 90)
+			(at 160.02 222.2499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11079,7 +11079,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 134.62 229.8699 90)
+			(at 160.02 224.7899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11088,7 +11088,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 132.08 228.6 0)
+			(at 157.48 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11097,7 +11097,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 132.08 228.6 0)
+			(at 157.48 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11106,7 +11106,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 132.08 228.6 0)
+			(at 157.48 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11115,7 +11115,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 132.08 228.6 0)
+			(at 157.48 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11124,7 +11124,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 132.08 228.6 0)
+			(at 157.48 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11149,7 +11149,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 63.5 190.5 90)
+		(at 88.9 185.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11158,7 +11158,7 @@
 		(fields_autoplaced yes)
 		(uuid "e0f336b4-519c-4dd5-9b9b-c717fc70f08e")
 		(property "Reference" "D25"
-			(at 66.04 189.2299 90)
+			(at 91.44 184.1499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11167,7 +11167,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 66.04 191.7699 90)
+			(at 91.44 186.6899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11176,7 +11176,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 63.5 190.5 0)
+			(at 88.9 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11185,7 +11185,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 63.5 190.5 0)
+			(at 88.9 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11194,7 +11194,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 63.5 190.5 0)
+			(at 88.9 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11203,7 +11203,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 63.5 190.5 0)
+			(at 88.9 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11212,7 +11212,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 190.5 0)
+			(at 88.9 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11237,7 +11237,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 127 205.74 180)
+		(at 152.4 200.66 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11246,7 +11246,7 @@
 		(fields_autoplaced yes)
 		(uuid "e5299cd1-1041-436f-8250-7ae9f2208ae1")
 		(property "Reference" "SW34"
-			(at 127 200.66 0)
+			(at 152.4 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11254,7 +11254,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 127 203.2 0)
+			(at 152.4 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11262,7 +11262,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 127 210.82 0)
+			(at 152.4 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11271,7 +11271,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 210.82 0)
+			(at 152.4 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11280,7 +11280,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 127 205.74 0)
+			(at 152.4 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11305,7 +11305,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 132.08 209.55 90)
+		(at 157.48 204.47 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11314,7 +11314,7 @@
 		(fields_autoplaced yes)
 		(uuid "e5bf4b0c-5e4f-4a43-a1be-2a0b5dace265")
 		(property "Reference" "D34"
-			(at 134.62 208.2799 90)
+			(at 160.02 203.1999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11323,7 +11323,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 134.62 210.8199 90)
+			(at 160.02 205.7399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11332,7 +11332,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 132.08 209.55 0)
+			(at 157.48 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11341,7 +11341,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 132.08 209.55 0)
+			(at 157.48 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11350,7 +11350,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 132.08 209.55 0)
+			(at 157.48 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11359,7 +11359,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 132.08 209.55 0)
+			(at 157.48 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11368,7 +11368,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 132.08 209.55 0)
+			(at 157.48 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11393,7 +11393,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 149.86 85.09 180)
+		(at 175.26 80.01 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11402,7 +11402,7 @@
 		(fields_autoplaced yes)
 		(uuid "e7636bef-f15e-42d2-ab93-8b597027c63b")
 		(property "Reference" "SW11"
-			(at 149.86 80.01 0)
+			(at 175.26 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11410,7 +11410,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 149.86 82.55 0)
+			(at 175.26 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11418,7 +11418,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 149.86 90.17 0)
+			(at 175.26 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11427,7 +11427,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 90.17 0)
+			(at 175.26 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11436,7 +11436,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 149.86 85.09 0)
+			(at 175.26 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11461,7 +11461,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 86.36 127 90)
+		(at 111.76 121.92 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11470,7 +11470,7 @@
 		(fields_autoplaced yes)
 		(uuid "e8a56f04-ca5d-4c31-afff-987d7bafff2e")
 		(property "Reference" "D20"
-			(at 88.9 125.7299 90)
+			(at 114.3 120.6499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11479,7 +11479,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 88.9 128.2699 90)
+			(at 114.3 123.1899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11488,7 +11488,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 86.36 127 0)
+			(at 111.76 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11497,7 +11497,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 86.36 127 0)
+			(at 111.76 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11506,7 +11506,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 86.36 127 0)
+			(at 111.76 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11515,7 +11515,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 86.36 127 0)
+			(at 111.76 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11524,7 +11524,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 86.36 127 0)
+			(at 111.76 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11549,7 +11549,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 177.8 228.6 90)
+		(at 203.2 223.52 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11558,7 +11558,7 @@
 		(fields_autoplaced yes)
 		(uuid "edace037-edc1-4c11-85d7-bfa62e6298f6")
 		(property "Reference" "D42"
-			(at 180.34 227.3299 90)
+			(at 205.74 222.2499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11567,7 +11567,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 180.34 229.8699 90)
+			(at 205.74 224.7899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11576,7 +11576,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 177.8 228.6 0)
+			(at 203.2 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11585,7 +11585,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 177.8 228.6 0)
+			(at 203.2 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11594,7 +11594,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 177.8 228.6 0)
+			(at 203.2 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11603,7 +11603,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 177.8 228.6 0)
+			(at 203.2 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11612,7 +11612,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 228.6 0)
+			(at 203.2 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11637,7 +11637,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 224.79 180)
+		(at 106.68 219.71 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11646,7 +11646,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1d5b5c6-891e-4aa5-8323-a6b3a583cdd1")
 		(property "Reference" "SW38"
-			(at 81.28 219.71 0)
+			(at 106.68 214.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11654,7 +11654,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 81.28 222.25 0)
+			(at 106.68 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11662,7 +11662,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 81.28 229.87 0)
+			(at 106.68 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11671,7 +11671,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 229.87 0)
+			(at 106.68 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11680,7 +11680,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 224.79 0)
+			(at 106.68 219.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11705,7 +11705,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 123.19 180)
+		(at 83.82 118.11 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11714,7 +11714,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1d947c5-82ee-4f35-8ee1-3cb6872b0705")
 		(property "Reference" "SW19"
-			(at 58.42 118.11 0)
+			(at 83.82 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11722,7 +11722,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 120.65 0)
+			(at 83.82 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11730,7 +11730,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 58.42 128.27 0)
+			(at 83.82 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11739,7 +11739,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 58.42 128.27 0)
+			(at 83.82 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11748,7 +11748,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 58.42 123.19 0)
+			(at 83.82 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11773,7 +11773,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 154.94 209.55 90)
+		(at 180.34 204.47 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11782,7 +11782,7 @@
 		(fields_autoplaced yes)
 		(uuid "f345a86d-85ba-4deb-9df1-d235e966cc01")
 		(property "Reference" "D35"
-			(at 157.48 208.2799 90)
+			(at 182.88 203.1999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11791,7 +11791,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 157.48 210.8199 90)
+			(at 182.88 205.7399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11800,7 +11800,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 154.94 209.55 0)
+			(at 180.34 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11809,7 +11809,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 154.94 209.55 0)
+			(at 180.34 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11818,7 +11818,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 154.94 209.55 0)
+			(at 180.34 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11827,7 +11827,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 154.94 209.55 0)
+			(at 180.34 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11836,7 +11836,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 154.94 209.55 0)
+			(at 180.34 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11861,7 +11861,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 81.28 205.74 180)
+		(at 106.68 200.66 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11870,7 +11870,7 @@
 		(fields_autoplaced yes)
 		(uuid "f3e18452-f294-4bab-a1c2-03a00bb32098")
 		(property "Reference" "SW32"
-			(at 81.28 200.66 0)
+			(at 106.68 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11878,7 +11878,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 81.28 203.2 0)
+			(at 106.68 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11886,7 +11886,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 81.28 210.82 0)
+			(at 106.68 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11895,7 +11895,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 210.82 0)
+			(at 106.68 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11904,7 +11904,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 81.28 205.74 0)
+			(at 106.68 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11929,7 +11929,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 177.8 127 90)
+		(at 203.2 121.92 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11938,7 +11938,7 @@
 		(fields_autoplaced yes)
 		(uuid "f7c2c50f-ad5c-4a07-8fc7-af0a4bcda477")
 		(property "Reference" "D24"
-			(at 180.34 125.7299 90)
+			(at 205.74 120.6499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11947,7 +11947,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 180.34 128.2699 90)
+			(at 205.74 123.1899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11956,7 +11956,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 177.8 127 0)
+			(at 203.2 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11965,7 +11965,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 177.8 127 0)
+			(at 203.2 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11974,7 +11974,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 177.8 127 0)
+			(at 203.2 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11983,7 +11983,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 177.8 127 0)
+			(at 203.2 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11992,7 +11992,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 127 0)
+			(at 203.2 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12017,7 +12017,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 86.36 69.85 90)
+		(at 111.76 64.77 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12026,7 +12026,7 @@
 		(fields_autoplaced yes)
 		(uuid "f875d1a4-d3c1-442b-9026-7da98524f333")
 		(property "Reference" "D2"
-			(at 88.9 68.5799 90)
+			(at 114.3 63.4999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12035,7 +12035,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 88.9 71.1199 90)
+			(at 114.3 66.0399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12044,7 +12044,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 86.36 69.85 0)
+			(at 111.76 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12053,7 +12053,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 86.36 69.85 0)
+			(at 111.76 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12062,7 +12062,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 86.36 69.85 0)
+			(at 111.76 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12071,7 +12071,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 86.36 69.85 0)
+			(at 111.76 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12080,7 +12080,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 86.36 69.85 0)
+			(at 111.76 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12105,7 +12105,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 172.72 104.14 180)
+		(at 198.12 99.06 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12114,7 +12114,7 @@
 		(fields_autoplaced yes)
 		(uuid "fa376256-ed32-4f5a-ab6d-be6041083415")
 		(property "Reference" "SW18"
-			(at 172.72 99.06 0)
+			(at 198.12 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12122,7 +12122,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 172.72 101.6 0)
+			(at 198.12 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12130,7 +12130,7 @@
 			)
 		)
 		(property "Footprint" "Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_MX_1.00u"
-			(at 172.72 109.22 0)
+			(at 198.12 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12139,7 +12139,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 109.22 0)
+			(at 198.12 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12148,7 +12148,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 172.72 104.14 0)
+			(at 198.12 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12173,7 +12173,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 86.36 107.95 90)
+		(at 111.76 102.87 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12182,7 +12182,7 @@
 		(fields_autoplaced yes)
 		(uuid "fe13a2a9-187f-450b-b462-cc0013776b3e")
 		(property "Reference" "D14"
-			(at 88.9 106.6799 90)
+			(at 114.3 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12191,7 +12191,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 88.9 109.2199 90)
+			(at 114.3 104.1399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12200,7 +12200,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 86.36 107.95 0)
+			(at 111.76 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12209,7 +12209,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 86.36 107.95 0)
+			(at 111.76 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12218,7 +12218,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 86.36 107.95 0)
+			(at 111.76 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12227,7 +12227,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 86.36 107.95 0)
+			(at 111.76 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12236,7 +12236,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 86.36 107.95 0)
+			(at 111.76 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
