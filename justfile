@@ -5,15 +5,22 @@ pcb:
 pcb-drc:
   kicad-cli pcb drc --output --all-track-errors --schematic-parity --format=json --severity-all ./pcb/chiral.kicad_pcb
 
-pcb-export:
+@gen-gerbers:
+  kicad-cli pcb export gerbers --cl --board-plot-params \
+    --output ./pcb/gerber/chiral-keyboard \
+    ./pcb/chiral.kicad_pcb
+
+@gen-drill:
+  kicad-cli pcb export drill \
+    --output ./pcb/gerber/chiral-keyboard \
+    ./pcb/chiral.kicad_pcb
+
+gerbers:
   #!/usr/bin/env sh
   rm -rf ./pcb/chiral-keyboard.zip ./pcb/gerber
-  kicad-cli pcb export gerbers --output ./pcb/gerber/chiral-keyboard ./pcb/chiral.kicad_pcb
-  kicad-cli pcb export drill --output ./pcb/gerber/chiral-keyboard ./pcb/chiral.kicad_pcb
+  just gen-gerbers gen-drill
   cd ./pcb/gerber
   zip -r ../chiral-keyboard.zip ./chiral-keyboard
-
-alias gerbers := pcb-export
 
 svg-schematic:
   kicad-cli sch export svg -t arcana ./pcb/chiral.kicad_sch
