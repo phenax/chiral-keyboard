@@ -9,7 +9,7 @@ Custom ortholinear split keyboard designed for my hands running on RP2040 zero.
 just gerbers
 ```
 
-This will generate gerber zip file in `pcb/chiral-keyboard.zip`
+This will generate gerber zip file in `hardware/chiral-keyboard.zip`
 
 ### Design
 

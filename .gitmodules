@@ -1,6 +1,6 @@
-[submodule "rp2040-zero"]
-	path = pcb/lib/rp2040-zero
+[submodule "hardware/lib/rp2040-zero"]
+	path = hardware/lib/rp2040-zero
 	url = git@github.com:dj505/RP2040-Zero-KiCAD.git
-[submodule "keyswitches.pretty"]
-	path = pcb/lib/keyswitches.pretty
+[submodule "hardware/lib/keyswitches.pretty"]
+	path = hardware/lib/keyswitches.pretty
 	url = git@github.com:daprice/keyswitches.pretty.git

@@ -4,6 +4,6 @@
 *-save.kicad_pcb
 fp-info-cache
 *.log
-pcb/#auto_saved_files#
-pcb/gerber/
-pcb/chiral-backups/
+hardware/#auto_saved_files#/
+hardware/gerber/
+hardware/chiral-backups/
