@@ -1,4 +1,4 @@
-# Chiral keyboard (WIP)
+# Chiral keyboard
 
 Custom ortholinear split keyboard designed for my hands running on RP2040 zero.
 
@@ -13,9 +13,9 @@ This will generate gerber zip file in `hardware/chiral-keyboard.zip`
 
 ### Design
 
-| PCB | Schematic |
-|---|---|
-| ![pcb](./pcb.svg) | ![schematic](./chiral.svg) |
+| PCB | Schematic | Real |
+|---|---|---|
+| ![pcb](./pcb.svg) | ![schematic](./chiral.svg) | ![pic](./picture.jpg) |
 
 
 ## Resources
