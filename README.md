@@ -2,6 +2,9 @@
 
 Custom ortholinear split keyboard designed for my hands running on RP2040 zero.
 
+## QMK
+Defined here: https://github.com/phenax/chiral-qmk
+
 ## PCB
 
 ### Generate gerber files
